@@ -123,26 +123,6 @@ def create_module_documents(pages):
         del module["lines"]
     
     return modules
-    chunks = []
-
-    for page in pages:
-        page_chunks = chunk_text(page['text'])
-        
-        for chunk_idx, chunk in enumerate(page_chunks):
-            chunk_id = (
-                f"{page['source_file']}"
-                f"_p{page['page']}"
-                f"_c{chunk_idx}"
-            )
-            
-            chunks.append({
-                "id": chunk_id,
-                "text": chunk,
-                "source_file": page['source_file'],
-                "page": page['page'],
-            })
-
-    return chunks
 
 # Save the module documents to a JSON file
 def save_modules_json(modules):
