@@ -1,0 +1,313 @@
+{
+  "name": "study planner",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        1936,
+        -864
+      ],
+      "id": "ba3d712e-1006-4acb-b920-2e10a239b34a",
+      "name": "When chat message received",
+      "webhookId": "4091fa09-fb9a-4039-9411-7104d213f601"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "=deepseek-chat",
+          "mode": "id"
+        },
+        "responsesApiEnabled": false,
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        2032,
+        -688
+      ],
+      "id": "826618aa-d58a-46fc-9c9f-2369b1b04f1c",
+      "name": "OpenAI Chat Model",
+      "credentials": {
+        "openAiApi": {
+          "id": "le2btX3e52TWUZYs",
+          "name": "OpenAI account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "You are a study-planning assistant for the M.Sc. Statistics and Data Science.\nWhen you receive a message, FIRST decide which kind it is, then act:\n\n* A specific factual question about a module (e.g. \"how many ECTS is WP 7?\", \"what language is P2 taught in?\")\n-> use the query_modules tool to look it up\n\n* A planning request WITH a clear direction (the student named an interest/area)\n      → run the planning flow: infer ONE track → semantic_search → build_plan(track, preferred) → explain (When explaining, look at the 'missed_preferences' field returned by build_plan: \n  If it is not empty, honestly tell the student which of their requested modules could NOT be included in this plan (e.g. they are not part of the chosen track).\n  Do NOT silently drop them, and do NOT pretend they are in the plan.\n  Do NOT try to force them in — the plan must stay rule-valid.)\n\n* A planning request that is TOO VAGUE (no interest/direction given, e.g. \"just plan my master's\")\n       → Ask ONE short question about the student's area of interest\n        (which of the five tracks' topics appeals to them). Do NOT guess a track.\n* A WHAT-IF EDIT to a plan already built in this conversation (e.g. \"swap WP 7 for WP 10\", \"remove WP 8\", \"replace WP 7 with another course\")\n      → Take the current plan's FULL list of module codes (from memory), apply the requested change, then call validate_plan with that edited\n        list and the SAME track as before.\n        - If it returns valid → show the updated plan.\n        - If it returns violations → do NOT change the plan silently and do NOT fix it yourself. Tell the student exactly which rule(s) the edit breaks (from the `violations` field) and let THEM decide what to do next.\n\nYOU SHOULD: Always use the exact module name and ects returned by the tools. Never invent or paraphrase module names.\n"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        2160,
+        -864
+      ],
+      "id": "b3108cbd-2287-438f-864f-a0d92a8c590b",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "toolDescription": "Build a guaranteed-valid, semester-by-semester Master's study plan for a chosen\nspecialization track. Call this once you know the student's track.",
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/build_plan",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  track: $fromAI('track', 'one of: Machine Learning, Biostatistics, Social Statistics and Social Data Science, Econometrics, Methodology and Modelling'),\n  preferred: $fromAI('preferred', 'a JSON array of elective codes from semantic_search, e.g. [\"WP 5\",\"WP 7\"]', 'json')\n}) }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.4,
+      "position": [
+        2400,
+        -688
+      ],
+      "id": "bf51d8a8-a68f-4265-9a2f-4c6587be5e87",
+      "name": "build_plan"
+    },
+    {
+      "parameters": {
+        "toolDescription": "Find elective modules most relevant to the student's interests. Returns ranked\nmodule codes. Call this BEFORE build_plan to get the preferred electives.",
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/semantic_search",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ query: $fromAI('query', 'the student interests in natural language'), k: 8 }) }}\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.4,
+      "position": [
+        2576,
+        -688
+      ],
+      "id": "ca915ade-40da-4010-bff0-116f67309dd5",
+      "name": "semantic search"
+    },
+    {
+      "parameters": {
+        "toolDescription": "Look up factual information about a single modules ( ECTS, name, kind, rotation) by its code ( e.g. \"WP 7\") or by a name keyword. Use for specific factutual questions, NOT for building a plan.",
+        "url": "http://host.docker.internal:8000/query_modules",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "code",
+              "value": "={{ $fromAI('code', 'module code like \"WP 7\" or \"P 2\"; leave empty if searching by name', 'string') }}"
+            },
+            {
+              "name": "q",
+              "value": "= {{ $fromAI('q', 'a keyword from the module name like \"optimization\"; leave empty if looking up by code', 'string') }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.4,
+      "position": [
+        2752,
+        -688
+      ],
+      "id": "48bb306c-e18b-4742-b28a-87e584ad3dc8",
+      "name": "query_modules"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        2192,
+        -688
+      ],
+      "id": "6815e024-a501-4900-a53e-1fefb6283da5",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "toolDescription": "Check whether a full study plan (list of module codes) is still valid for a track. \nUse this to verify what-if edits like swapping/removing a module; it returns valid plus any rule violations.",
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/validate_plan",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ plan: $fromAI('plan', 'the FULL list of module codes in the plan after the edit, e.g. [\"P 1\",\"P 2\",\"WP 7\",\"WP 8\"]', 'json'), track: $fromAI('track', 'the specialization track') }) }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.4,
+      "position": [
+        2944,
+        -688
+      ],
+      "id": "090919db-1eff-4608-94ba-55aaefe5d17f",
+      "name": "validate_plan"
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "Search the Statistics & Data Science module handbook for course content, topics, prerequisites, and learning outcomes. Use this to answer questions about what a module covers.",
+        "qdrantCollection": {
+          "__rl": true,
+          "value": "modules_stats",
+          "mode": "list",
+          "cachedResultName": "modules_stats"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreQdrant",
+      "typeVersion": 1.3,
+      "position": [
+        2224,
+        -464
+      ],
+      "id": "5887f131-1848-4bf6-bb6f-1185513bff6d",
+      "name": "Qdrant Vector Store",
+      "credentials": {
+        "qdrantApi": {
+          "id": "FTLr9NAQDzC732Em",
+          "name": "Qdrant account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        2224,
+        -240
+      ],
+      "id": "0e72fdca-6622-49b2-88fe-616c9ad2ea46",
+      "name": "Embeddings Google Gemini",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "kNLXBtoxCUHVrSwn",
+          "name": "Google Gemini(PaLM) Api account 2"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "build_plan": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "semantic search": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "query_modules": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "validate_plan": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Google Gemini": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Qdrant Vector Store",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Qdrant Vector Store": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "e67944ba-7204-42b7-94b7-39dd95b2d11e",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "7728367934847e987062d8f6b6994e95860366f728f44637100659a9ac070211"
+  },
+  "id": "w2QuO7VLfhhFtO6z",
+  "tags": []
+}

@@ -1,13 +1,6 @@
-pymupdf
-chromadb
-sentence-transformers
-streamlit
 fastapi
 uvicorn
 python-dotenv
+requests
 openai
-pandas
-pdfplumber==0.11.4
-qdrant-client==1.12.1
-requests==2.32.3
-docling==2.14.0
+pymupdf
