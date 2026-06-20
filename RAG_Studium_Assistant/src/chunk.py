@@ -1,4 +1,4 @@
-import os, json
+import os, json, sys
 import fitz
 import re
 from dotenv import load_dotenv
@@ -9,9 +9,13 @@ import pathlib
 load_dotenv()
 client = OpenAI(api_key=os.getenv("DEEPSEEK_API_KEY"), base_url="https://api.deepseek.com")
 
-PDF = "data/raw_pdfs/master_module_catalogue.pdf"
+# Convention: data/raw_pdfs/{program}.pdf -> data/chunks/{program}_chunks.json
+# Add a handbook: drop {program}.pdf into data/raw_pdfs/ and run `python -m src.chunk {program}`
+program = sys.argv[1] if len(sys.argv) > 1 else "stat"
+PDF = f"data/raw_pdfs/{program}.pdf"
+OUT_PATH = f"data/chunks/{program}_chunks.json"
 doc = fitz.open(PDF)
-print("Number of pages:", doc.page_count)
+print(f"Program: {program} | pages: {doc.page_count}")
 
 # =============================================================================
 # PART 1 — Extract module outline from the front pages via LLM
@@ -133,6 +137,6 @@ else:
 # =============================================================================
 # PART 5 - Output
 # =============================================================================
-out = pathlib.Path("data/chunks/chunks.json")
+out = pathlib.Path(OUT_PATH)
 out.write_text(json.dumps(chunks, ensure_ascii=False, indent=2))
 print("wrote", out, "—", len(chunks), "chunks")

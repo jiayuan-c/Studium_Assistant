@@ -1,3 +1,7 @@
 .env
 DESIGN_DECISIONS.md
 PROJECT_ROADMAP.md
+docs/STATUS.md
+__pycache__/
+*.pyc
+.DS_Store

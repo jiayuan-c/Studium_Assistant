@@ -1,0 +1,18 @@
+{
+  "program": "M.Sc. Economics (PStO 2025)",
+  "total_ects": 120,
+  "mandatory": ["P 1", "P 2", "P 3", "P 4", "P 5", "P 6"],
+  "scheduling_recommendation": {
+    "binding": true,
+    "note": "P 1-P 5 in semester 1 (30 ECTS); elective modules totaling 30 ECTS in semester 2 and 30 ECTS in semester 3; Final Module (P 6, thesis) in semester 4."
+  },
+  "tracks": {
+    "Economics": {
+      "total_ects": 60,
+      "clauses": [
+        {"type": "choose_modules", "n": 2, "from": ["WP 1", "WP 2", "WP 7", "WP 8"]},
+        {"type": "free_choice", "from": ["WP 1..WP 12"]}
+      ]
+    }
+  }
+}

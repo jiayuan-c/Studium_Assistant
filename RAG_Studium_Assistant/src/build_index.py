@@ -10,6 +10,7 @@ GEMINI_KEY = os.environ["GEMINI_API_KEY"]
 MODEL = "gemini-embedding-001"
 COLLECTION = "modules_stats"
 QH = {"api-key": QDRANT_KEY}
+PROGRAMS = ["stat", "eco", "lps"]   # handbooks to index (add more here)
 
 
 def embed(text):
@@ -27,22 +28,25 @@ def embed(text):
 
 
 def main():
-    chunks = json.loads(Path("data/chunks/chunks.json").read_text())
-    modules = {m["code"]: m for m in json.loads(Path("data/processed/modules.json").read_text())}
-
-    points = []
-    for i, ch in enumerate(chunks):
-        m = modules.get(ch["code"], {})
-        points.append({
-            "id": i,
-            "vector": embed(ch["raw_text"]),
-            "payload": {
-                "content": ch["raw_text"],
-                "metadata": {"code": ch["code"], "name": m.get("name"),
-                             "ects": m.get("ects"), "kind": m.get("kind")},
-            },
-        })
-        print(f"[{i+1}/{len(chunks)}] {ch['code']} {m.get('name', '')}")
+    points, pid = [], 0
+    for program in PROGRAMS:
+        chunks = json.loads(Path(f"data/chunks/{program}_chunks.json").read_text())
+        modules = {m["code"]: m for m in
+                   json.loads(Path(f"data/processed/{program}_modules.json").read_text())}
+        for ch in chunks:
+            m = modules.get(ch["code"], {})
+            points.append({
+                "id": pid,
+                "vector": embed(ch["raw_text"]),
+                "payload": {
+                    "content": ch["raw_text"],
+                    "metadata": {"program": program, "code": ch["code"],
+                                 "name": m.get("name"), "ects": m.get("ects"),
+                                 "kind": m.get("kind")},
+                },
+            })
+            print(f"[{program}] {ch['code']} {m.get('name', '')}")
+            pid += 1
 
     dim = len(points[0]["vector"])
     requests.delete(f"{QDRANT_URL}/collections/{COLLECTION}", headers=QH)
@@ -50,7 +54,7 @@ def main():
                  json={"vectors": {"size": dim, "distance": "Cosine"}})
     requests.put(f"{QDRANT_URL}/collections/{COLLECTION}/points?wait=true",
                  headers=QH, json={"points": points})
-    print(f"Done: {len(points)} modules in Qdrant '{COLLECTION}', dim={dim}")
+    print(f"Done: {len(points)} modules ({', '.join(PROGRAMS)}) in Qdrant '{COLLECTION}', dim={dim}")
 
 
 if __name__ == "__main__":

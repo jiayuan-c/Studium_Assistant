@@ -1,11 +1,15 @@
-import os, json, pathlib
+import os, json, sys, pathlib
 from dotenv import load_dotenv
 from openai import OpenAI
 
 load_dotenv()
 client = OpenAI(api_key=os.getenv("DEEPSEEK_API_KEY"), base_url="https://api.deepseek.com")
 
-chunks = json.loads(pathlib.Path("data/chunks/chunks.json").read_text())
+# Convention: data/chunks/{program}_chunks.json -> data/processed/{program}_modules.json
+program = sys.argv[1] if len(sys.argv) > 1 else "stat"
+chunks = json.loads(pathlib.Path(f"data/chunks/{program}_chunks.json").read_text())
+OUT_PATH = f"data/processed/{program}_modules.json"
+print(f"Program: {program} | {len(chunks)} chunks")
 
 SCHEMA_PROMPT = """
 You extract structured data from ONE module of a university module handbook. 
@@ -104,6 +108,6 @@ if failures:
     print("❌ FAIL:")
     for f in failures: print("   -", f)
 else:
-    pathlib.Path("data/processed/modules.json").write_text(
+    pathlib.Path(OUT_PATH).write_text(
         json.dumps(modules, ensure_ascii=False, indent=2))
-    print("✅ all hard checks passed → wrote data/processed/modules.json")
+    print(f"✅ all hard checks passed → wrote {OUT_PATH}")

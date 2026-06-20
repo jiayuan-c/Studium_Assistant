@@ -86,8 +86,8 @@ python -m uvicorn src.api:app --host 0.0.0.0 --port 8000
    - **Qdrant** → the `QDRANT_URL` + `QDRANT_API_KEY` above
    - **Google Gemini** → your Gemini key (chat model **and** the embeddings node)
    - **DeepSeek** (OpenAI-compatible, base URL `https://api.deepseek.com/v1`) if used
-4. The HTTP tool nodes call FastAPI at `http://host.docker.internal:8000`
-   (n8n in Docker reaching FastAPI on the host). Make sure FastAPI runs with
+4. The HTTP tool nodes call FastAPI at `http://host.docker.internal:8000`. 
+Make sure FastAPI runs with
    `--host 0.0.0.0` so the container can reach it.
 5. **The embeddings node must use `gemini-embedding-001`** — the same model used
    to build the index (dimension 3072), or retrieval will fail.
