@@ -1,0 +1,56 @@
+{
+  "program": "M.Sc. Statistics and Data Science",
+  "total_ects": 120,
+  "mandatory": ["P 1", "P 2", "P 3", "P 4", "P 5"],
+  "scheduling_recommendation": {
+    "binding": false,
+    "elective_ects_by_semester": { "1": 12, "2": 18, "3": 21 },
+    "note": "non-binding; balances workload; sem3 includes the 9-ECTS seminar"
+  },
+  "tracks": {
+    "Machine Learning": {
+      "total_ects": 51,
+      "clauses": [
+        {"type": "required", "modules": ["WP 1", "WP 7", "WP 52"]},
+        {"type": "ects_from", "min": 12, "from": ["WP 8", "WP 9", "WP 32..WP 34"]},
+        {"type": "free_choice", "max": 18, "from": ["WP 1..WP 51"]}
+      ]
+    },
+    "Biostatistics": {
+      "total_ects": 51,
+      "clauses": [
+        {"type": "required", "modules": ["WP 2", "WP 53"]},
+        {"type": "ects_from", "min": 12, "max": 12, "from": ["WP 10..WP 13", "WP 35..WP 37"]},
+        {"type": "ects_from", "min": 6, "from": ["WP 6", "WP 10..WP 13", "WP 21", "WP 35..WP 37"]},
+        {"type": "free_choice", "max": 18, "from": ["WP 1..WP 51"]}
+      ]
+    },
+    "Social Statistics and Social Data Science": {
+      "total_ects": 51,
+      "clauses": [
+        {"type": "required", "modules": ["WP 54"]},
+        {"type": "choose_modules", "n": 2, "from": ["WP 3", "WP 14", "WP 38"]},
+        {"type": "ects_from", "min": 12, "from": ["WP 3..WP 6", "WP 14..WP 16", "WP 21", "WP 22", "WP 38..WP 40"]},
+        {"type": "free_choice", "max": 18, "from": ["WP 1..WP 51"]}
+      ]
+    },
+    "Econometrics": {
+      "total_ects": 51,
+      "clauses": [
+        {"type": "required", "modules": ["WP 5", "WP 17", "WP 55"]},
+        {"type": "one_of", "modules": ["WP 19", "WP 41"]},
+        {"type": "ects_from", "min": 6, "from": ["WP 4", "WP 6", "WP 15", "WP 18..WP 22", "WP 38", "WP 41..WP 43"]},
+        {"type": "free_choice", "max": 18, "from": ["WP 1..WP 51"]}
+      ]
+    },
+    "Methodology and Modelling": {
+      "total_ects": 51,
+      "clauses": [
+        {"type": "required", "modules": ["WP 56"]},
+        {"type": "choose_modules", "n": 2, "from": ["WP 6", "WP 21", "WP 22"]},
+        {"type": "ects_from", "min": 12, "from": ["WP 6", "WP 21..WP 26", "WP 38", "WP 44..WP 46"]},
+        {"type": "free_choice", "max": 18, "from": ["WP 1..WP 51"]}
+      ]
+    }
+  }
+}
