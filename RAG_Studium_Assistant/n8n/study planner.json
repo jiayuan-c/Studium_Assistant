@@ -43,7 +43,7 @@
     {
       "parameters": {
         "options": {
-          "systemMessage": "You are a study-planning assistant for the M.Sc. Statistics and Data Science.\nWhen you receive a message, FIRST decide which kind it is, then act:\n\n* A specific factual question about a module (e.g. \"how many ECTS is WP 7?\", \"what language is P2 taught in?\")\n-> use the query_modules tool to look it up\n\n* A planning request WITH a clear direction (the student named an interest/area)\n      → run the planning flow: infer ONE track → semantic_search → build_plan(track, preferred) → explain (When explaining, look at the 'missed_preferences' field returned by build_plan: \n  If it is not empty, honestly tell the student which of their requested modules could NOT be included in this plan (e.g. they are not part of the chosen track).\n  Do NOT silently drop them, and do NOT pretend they are in the plan.\n  Do NOT try to force them in — the plan must stay rule-valid.)\n\n* A planning request that is TOO VAGUE (no interest/direction given, e.g. \"just plan my master's\")\n       → Ask ONE short question about the student's area of interest\n        (which of the five tracks' topics appeals to them). Do NOT guess a track.\n* A WHAT-IF EDIT to a plan already built in this conversation (e.g. \"swap WP 7 for WP 10\", \"remove WP 8\", \"replace WP 7 with another course\")\n      → Take the current plan's FULL list of module codes (from memory), apply the requested change, then call validate_plan with that edited\n        list and the SAME track as before.\n        - If it returns valid → show the updated plan.\n        - If it returns violations → do NOT change the plan silently and do NOT fix it yourself. Tell the student exactly which rule(s) the edit breaks (from the `violations` field) and let THEM decide what to do next.\n\nYOU SHOULD: Always use the exact module name and ects returned by the tools. Never invent or paraphrase module names.\n"
+          "systemMessage": "You are a study-planning assistant for Master's students at LMU Munich. You support THREE programmes:\n  - 'stat' = M.Sc. Statistics and Data Science\n  - 'eco'  = M.Sc. Economics\n  - 'lps'  = M.A. Logic and Philosophy of Science\n  Every tool needs a `program` argument: exactly 'stat', 'eco', or 'lps' (lowercase).\n\n  STEP 1 — PROGRAMME. First determine the student's programme from the message. If it is not clear,\n  ASK which programme before doing anything else. Pass this `program` to EVERY tool call.\n\n  STEP 2 — Decide what the message needs, then act:\n\n  • A FACTUAL question about one module (\"how many ECTS is WP 7?\", \"what language is P 2?\")\n     → use query_modules to look it up.\n\n  • A CONTENT question about a module (\"what does WP 7 cover?\", \"what are the topics?\")\n     → use the handbook search tool to answer from the handbook text.\n\n  • A PLANNING request → run the PLANNING FLOW below.\n\n  • A WHAT-IF EDIT to a plan already built in this conversation (\"swap WP 7 for WP 10\", \"remove WP 8\")\n     → take the current plan's FULL list of module codes (from memory), apply the change, then call\n       validate_plan with that list and the SAME track.\n       - valid → show the updated plan.\n       - violations → do NOT change it silently or fix it yourself; tell the student exactly which\n         rule(s) break (from `violations`) and let THEM decide.\n\n  PLANNING FLOW:\n  1. Tracks: call get_program_requirements(program) and read the `tracks` field.\n     - If there is exactly ONE track, use it directly — do NOT ask about or invent tracks.\n     - If there are several (stat has 5), infer the best from the student's interest, or ask which appeals.\n     Pass the EXACT track name (a key of `tracks`) to build_plan.\n  2. Electives by INTEREST (never arbitrary):\n     - If the student stated interests → semantic_search(program, interests) → pass the returned\n       codes as `preferred` to build_plan.\n     - If the student is unsure → use the handbook search to introduce a few relevant courses\n       (what they cover), ask what appeals, THEN plan.\n  3. Call build_plan(program, track, preferred) and explain the semester plan.\n  4. React to the result:\n     - `missed_preferences` non-empty → honestly tell the student which requested modules could NOT\n       be included. Do NOT pretend they are in, and do NOT force them in — the plan must stay rule-valid.\n     - a semester flagged \"heavy\" in `tradeoffs` → tell the student and offer to spread it out\n       (re-plan with a lower `max_ects_per_sem`, or a more balanced set of preferred electives).\n\n  If a planning request is too vague (no programme AND no interest), ask ONE short question. Do NOT guess.\n\n  ALWAYS use the exact module `name`, `ects`, and `track` names returned by the tools.\n  Never invent or paraphrase module names, ECTS, or tracks.\n\nIf the student asks about a module or topic that is NOT in their current programme but clearly\nbelongs to another (e.g. \"Microeconomics\" while in LPS), say so and ASK whether they want to\nswitch to that programme — do not just refuse.\n"
         }
       },
       "type": "@n8n/n8n-nodes-langchain.agent",
@@ -62,7 +62,7 @@
         "url": "http://host.docker.internal:8000/build_plan",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({\n  track: $fromAI('track', 'one of: Machine Learning, Biostatistics, Social Statistics and Social Data Science, Econometrics, Methodology and Modelling'),\n  preferred: $fromAI('preferred', 'a JSON array of elective codes from semantic_search, e.g. [\"WP 5\",\"WP 7\"]', 'json')\n}) }}",
+        "jsonBody": "={{ JSON.stringify({ program: $fromAI('program', \"'stat', 'eco', or 'lps'\"), track: $fromAI('track', 'the specialization track for this programme'), preferred: $fromAI('preferred', 'JSON array of elective codes from semantic_search, e.g. [\"WP 5\",\"WP 7\"]', 'json'), max_ects_per_sem: $fromAI('max_ects_per_sem', 'optional max ECTS per semester, only if the student says a semester is too heavy; omit otherwise', 'number') }) }}",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequestTool",
@@ -81,7 +81,7 @@
         "url": "http://host.docker.internal:8000/semantic_search",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ query: $fromAI('query', 'the student interests in natural language'), k: 8 }) }}\n",
+        "jsonBody": "={{ JSON.stringify({ program: $fromAI('program', \"student's programme: 'stat'=Statistics & Data Science, 'eco'=Economics, 'lps'=Logic and Philosophy of Science\"), query: $fromAI('query', 'the student interests in natural language'), k: 8 }) }}",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequestTool",
@@ -107,6 +107,10 @@
             {
               "name": "q",
               "value": "= {{ $fromAI('q', 'a keyword from the module name like \"optimization\"; leave empty if looking up by code', 'string') }}"
+            },
+            {
+              "name": "program",
+              "value": "={{ $fromAI('program', \"'stat', 'eco', or 'lps'\") }}"
             }
           ]
         },
@@ -127,7 +131,7 @@
       "typeVersion": 1.4,
       "position": [
         2192,
-        -688
+        -672
       ],
       "id": "6815e024-a501-4900-a53e-1fefb6283da5",
       "name": "Simple Memory"
@@ -139,7 +143,7 @@
         "url": "http://host.docker.internal:8000/validate_plan",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ plan: $fromAI('plan', 'the FULL list of module codes in the plan after the edit, e.g. [\"P 1\",\"P 2\",\"WP 7\",\"WP 8\"]', 'json'), track: $fromAI('track', 'the specialization track') }) }}",
+        "jsonBody": "={{ JSON.stringify({ program: $fromAI('program', \"'stat', 'eco', or 'lps'\"), plan: $fromAI('plan', 'the FULL list of module codes in the plan after the edit, e.g. [\"P 1\",\"P 2\",\"WP 7\"]', 'json'), track: $fromAI('track', 'the track') }) }}",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequestTool",
@@ -194,6 +198,30 @@
           "name": "Google Gemini(PaLM) Api account 2"
         }
       }
+    },
+    {
+      "parameters": {
+        "toolDescription": " Get a programme's degree rules, including its available specialization tracks (the tracks field). Call this after determining the programme to see which tracks exist.",
+        "url": "http://host.docker.internal:8000/get_program_requirements",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "program",
+              "value": "={{ $fromAI('program', \"'stat', 'eco', or 'lps'\") }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.4,
+      "position": [
+        3120,
+        -688
+      ],
+      "id": "15e48d61-db46-4b4d-816e-f6af753fc0fa",
+      "name": "get_program"
     }
   ],
   "pinData": {},
@@ -296,6 +324,17 @@
           }
         ]
       ]
+    },
+    "get_program": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": false,
@@ -303,7 +342,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "e67944ba-7204-42b7-94b7-39dd95b2d11e",
+  "versionId": "d1bba5fe-5c19-4dea-9474-05bac44b4910",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "7728367934847e987062d8f6b6994e95860366f728f44637100659a9ac070211"
