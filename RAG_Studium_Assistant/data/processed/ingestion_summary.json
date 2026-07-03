@@ -1,0 +1,8 @@
+{
+  "chunking": "one retrieval chunk per module occurrence",
+  "chunks": 257,
+  "module_occurrences": 257,
+  "pdf_pages": 554,
+  "source_name": "RWTH_MSInf_2023_en_SoSe2026.pdf",
+  "source_pdf": "D:\\PycharmProjects\\suchmachinen\\RAG_Studium_Assistant\\data\\raw_pdfs\\RWTH_MSInf_2023_en_SoSe2026.pdf"
+}

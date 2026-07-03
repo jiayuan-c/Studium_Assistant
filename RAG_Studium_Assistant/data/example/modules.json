@@ -1,0 +1,1511 @@
+[
+  {
+    "section": "2.1",
+    "code": "P 1",
+    "name": "Practical Course in Advanced Topics in Computer Science",
+    "inf_code": "INF-PfTI",
+    "fields": {
+      "components": [
+        {
+          "teaching": "practical training",
+          "component": "Individual Practical Course in Advanced Topics in Computer Science",
+          "rota": "WiSe, SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "150 h",
+          "ects": "6 CP"
+        },
+        {
+          "teaching": "training",
+          "component": "Team Practical Course in Advanced Topics in Computer Science",
+          "ects": "6 CP",
+          "rota": "SoSe"
+        }
+      ],
+      "type": "compulsory module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "2. Semester (MINF-M-120-KW, MINF-M-120, INF-M-120, MINF-M-120- MCI, MINF-M-120-MG, MINF-M-120-MW), 3. Semester (MINF-M-120- KW, MINF-M-120, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120- MW)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Programme Coordinator(INF-M-120)",
+      "contents": "The module is offered as a combination of group and individual practical course. Individual practical course means that a student collaborates individually with a research project of the Institute and solves an independent task. The student is therefore directly involved in the current research. In a group practical course small teams of students are formed who have to solve a prepared task. The tasks in group practical courses come from predetermined topics. Examples are practical courses about IT security, grid computing, Mobile and Distributed Systems, Mobile Business Applications, software engineering for advanced programmers, practical development of media systems, media design, user experience design, 3D modeling, sketching with hardware, or multimedia project competence. The practical courses are usually offered as courses with a total of 6 ECTS credits, so that students can combine different practical courses to a 12-ECTS module. A further 12 ECTS points can be allowed for the modules Special Topics in Computer Science for Master .",
+      "qualification_aims": "The students are introduced to the current research in computer science and learn independent problem solving in these areas.",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science"
+    }
+  },
+  {
+    "section": "2.2",
+    "code": "P 2",
+    "name": "Seminar on Special Topics in Computer Science for Master",
+    "inf_code": "INF-Ma-Sem",
+    "fields": {
+      "components": [
+        {
+          "teaching": "seminar",
+          "component": "Presentation Seminar",
+          "rota": "WiSe",
+          "attendance": "15 h (1 SWS)",
+          "selfstudy": "75 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "seminar",
+          "component": "Research Seminar",
+          "rota": "WiSe, SoSe",
+          "attendance": "15 h (1 SWS)",
+          "selfstudy": "75 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "entry_req": "none",
+      "time_during_study": "3. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "unmarked",
+      "type_of_examination": "Hausarbeit (20000-30000 Zeichen) und Referat (30-45 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Programme Coordinator(INF-M-120)",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science",
+      "teaching_lang": "German",
+      "contents": "The seminar focuses on current developments and research topics in Computer Science. One or two students select an individual topic from computer science. The students must research this topic, prepare a paper and a talk. They present the talk to the other students and face a critical discussion.",
+      "qualification_aims": "The students learn to investigate a complicated topic by themselves. Special emphasis is also on practicing presentation and lecture techniques.",
+      "part_of": "Masters Programme Computer Science (120 CP)"
+    }
+  },
+  {
+    "section": "2.3",
+    "code": "P 3",
+    "name": "Master Thesis and Examination",
+    "inf_code": "INF-MA",
+    "fields": {
+      "components": [
+        {
+          "component": "Master Thesis",
+          "rota": "WiSe, SoSe",
+          "ects": "25 CP"
+        },
+        {
+          "component": "Master Examination",
+          "rota": "WiSe",
+          "ects": "5 CP"
+        }
+      ],
+      "type": "compulsory module with compulsory module components",
+      "entry_req": "none",
+      "time_during_study": "4. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Masterarbeit (26 Wochen) und mündlich (20-40 Minute) Repeatability: once, next chance, Admission Requirements: none",
+      "responsible": "Programme Coordinator(INF-M-120)",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science",
+      "teaching_lang": "German",
+      "contents": "This module comprises the Master Thesis and the final examination. The students solve a nontrivial problem with scientific methods and document the solution within 26 weeks time. The examination consists of a presentation of the master thesis (about 20 min.), followed by maximally 20 minutes discussion about the master thesis and related topics.",
+      "qualification_aims": "The students learn to solve a nontrivial scientific problem with scientific methods and document the solution in a given time."
+    }
+  },
+  {
+    "section": "2.4",
+    "code": "WP 1",
+    "name": "Scientific Working and Teaching",
+    "inf_code": "INF-WAL",
+    "fields": {
+      "components": [
+        {
+          "teaching": "seminar",
+          "component": "Seminar: Scientific Working and Teaching",
+          "rota": "WiSe, SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        },
+        {
+          "teaching": "practical",
+          "component": "Practical Course: Scientific",
+          "rota": "WiSe",
+          "attendance": "60 h (4 SWS)",
+          "selfstudy": "60 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "training",
+          "component": "Working and Teaching",
+          "rota": "SoSe"
+        }
+      ],
+      "type": "elective module with compulsory module components, compulsory mod- ule with compulsory module components (MINF-M-120, MINF-M-120-KW, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120-MW)",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120-KW, MINF-M-120, INF-M-120, MINF-M-120- MCI, MINF-M-120-MG, MINF-M-120-MW), 3. Semester (INF-M-120)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "unmarked",
+      "type_of_examination": "mündlich (30-60 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science",
+      "teaching_lang": "German",
+      "contents": "This module gives an introduction and practical experience into scientific working and publishing as well as learning at university level. The students get advice and training in scientific working. In addition they get basic skills in university level teaching. A written homework where the focus lies on the structuring, not the content, gives them some practical experience in scientific publication. A first teaching experience is obtained by a tutorial they have to give in the class. The practical training comprises teaching obligations in the Bachelor programme. The teaching jobs must be prepared and executed independently. The students are, however, supervised by an experienced university teacher.",
+      "qualification_aims": "The students learn independent scientific work and publication. They get their first teaching experience in a university environment."
+    }
+  },
+  {
+    "section": "2.5",
+    "code": "WP 2",
+    "name": "Logic and Specification",
+    "inf_code": "INF-LoSp",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Logic and Specification",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "45 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Logic and Specification",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (INF-M-120), 3. Semester (INF-M-120)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. PhD Martin Hofmann",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science",
+      "teaching_lang": "German",
+      "contents": "Logic plays an important role in the specification of programs and hardware, representation and processing of knowledge, and as a foundation of mathematical proof. This module further pursues the basic modules Formal Specification and Verification , Logic for Computer Science . It either covers advanced automata theory, i.e. automata on infinite words and trees and the associated modal logics (MSO, LTL, mu-calculus), or foundations for computer aided theorem proving: sequent calculus, resolution, higher order logics, decision methods for SAT, arithmetics, equational logic, abstraction in model checking, type theory and reflection. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples. A special role plays the practical work with automatic and interactive theorem provers.",
+      "qualification_aims": "The students should be able to independently read and understand advanced textbooks and papers describing original research in the area of logic and specification. They should be able to apply the fundamental methods and results of those fields in their own research and use associated tools such as model checkers, SAT solvers, and theorem provers.",
+      "part_of": "Masters Programme Computer Science (120 CP)"
+    }
+  },
+  {
+    "section": "2.6",
+    "code": "WP 3",
+    "name": "Methods of Software Engineering",
+    "inf_code": "INF-MSE",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Methods of Software Engineering",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Methods of Software Engineering",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-B-150: Bachelor Programme in Computer Science with 30-CP Minor Subject - INF-B-180-CL: Bachelor Programme in Computer Science plus Computer Linguistics - INF-B-180-MA: Bachelor Programme in Computer Science plus Mathe- matics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics - INF-LGY: Teaching Gymnasium - INF-M-120: Masters Programme Computer Science - MINF-B-180: Bachelor Programme in Media Informatics",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Programme Coordinator(INF-M-120)",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science",
+      "teaching_lang": "German",
+      "contents": "Software engineering is the discipline of engineering large software systems. This comprises the provisioning and use of methods, procedures and tools for developing, running and maintaining software systems. The topic of this module is the entire process of software development. It ranges from the requirement specifications over the software architecture up to the verification, validation and test. Further topics are formal methods, software process and a particular application domain. The UML-notion is the golden thread in the lecture. The lecture connects practical topics with the theoretical basis of software development. The module consists of a lecture and of additional exercises in groups. The concepts introduced in the lecture are trained in the exercises by means of practical applications. Particular software development tasks are solved with systematic methods.",
+      "qualification_aims": "The students shall get an overview of the most important procedures, methods and techniques for the systematic development of software systems. They should be able to propose approaches for solving practical software development problems and to implement them in a systematic way."
+    }
+  },
+  {
+    "section": "2.7",
+    "code": "WP 4",
+    "name": "Declarative Languages I",
+    "inf_code": "INF-DSI",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Declarative Languages I",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Declarative Languages I",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120-KW, MINF-M-120, INF-M-120, MINF-M-120- MCI, MINF-M-120-MG, MINF-M-120-MW), 3. Semester (INF-M-120)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. François Bry",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Modelling Languages Group",
+      "contents": "The usual (imperative) programming languages are basically instruction sets for processors, and this is usually their only purpose. In contrast to this programs in declarative languages, which can also be instructions for special abstract machines, may in addition be information sources which can be manipulated and used for other purposes. This module introduces declarative programming and query languages. Their properties and chances are discussed. The important aspects of declarative languages are introduced by examining concrete languages, for example, Prolog. Very important is the separation of the execution and control algorithms. Since declarative languages usually come with a control algorithm, which determines the operational semantics, it is not easy to formulate an abstract semantics which explains at a higher level what a program is supposed to do. Different approaches for abstract semantics are presented and compared. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "The students learn about declarative languages and should be able to assess their advantages and disadvantages. They should learn to develop programs in declarative languages and to exploit the possibilities of these languages.",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "2.8",
+    "code": "WP 5",
+    "name": "IT-Security",
+    "inf_code": "INF-ITS",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: IT-Security",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: IT-Security",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-M-120: Masters Programme Computer Science - MINF-B-180: Bachelor Programme in Media Informatics - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120-KW, MINF-M-120, INF-M-120, MINF-M-120- MCI, MINF-M-120-MG, MINF-M-120-MW), 3. Semester (INF-M-120), 5. Semester (INF-B-120, MINF-B-180)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "teaching_lang": "German",
+      "contents": "This module addresses particular security requirements and mechanisms as well as their realisation in distributed systems. It addresses the theoretical foundations and concepts of IT- and network security. These are in particular questions from areas like security engineering, threats and hazards, cryptography as well as different kinds of security mechanisms and their realisation. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples, for example, firewall configuration or cryptography. The students get practical experience in installation and maintenance of security relevant systems, applications and components.",
+      "qualification_aims": "The students develop a general understanding of the different kinds of security threats in distributed systems and they learn about the technical possibilities to counteract these threats."
+    }
+  },
+  {
+    "section": "2.9",
+    "code": "WP 6",
+    "name": "Introduction to Grid-Computing",
+    "inf_code": "INF-EGC",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Introduction to Grid-Computing",
+          "rota": "SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Introduction to Grid-Computing",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120-KW, MINF-M-120, INF-M-120, MINF-M-120- MCI, MINF-M-120-MG, MINF-M-120-MW), 3. Semester (INF-M-120)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "teaching_lang": "German",
+      "contents": "The lecture (and the accompanying exercises) addresses the foundations and implementations of modern distributed computing infrastructures (Grids) as required for the solution of many so-called Grand Challenge problems. Based on the paradigm of coordinated resource sharing in multi-institutional virtual organizations, the lecture identifies the fundamental scientific and practical questions imposed by the paradigm; assesses proposed solutions; investigates potential deployments and production systems; and looks into challenges when combining Grid concepts and similar infrastructures (e.g., Clouds). The lecture also looks at the integration of high performance computers (peta-and exascale) and mass storage systems (peta-and exabyte) with Grids. The course provides an introductory lecture on Grid Computing. After a detailed motivation, the principles of Grid Computing (Grids as loosely coupled distributed systems) and the necessary middleware concepts are examined. Implementations of these concepts are illustrated by examples. The problems of application development for Grids, of managing global production Grids, and of integrating high-performance computers are especifically addressed. Case studies are used to assess productive Grid installations. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "The students should firstly understand the basic challenges associated with modern distributed systems crossing organizational boundaries and provided in heterogeneous environments. Secondly, they should be able to evaluate and classify proposed solutions. In the practical part the students should be enabled to implement core Grid concepts and to use existing Grid middleware."
+    }
+  },
+  {
+    "section": "2.10",
+    "code": "WP 8",
+    "name": "Special Topics for Master I",
+    "inf_code": "INF-M-VT1",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Special Topics for Master I",
+          "rota": "WiSe, SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "45 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Special Topics for Master I",
+          "rota": "WiSe, SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components, compulsory mod- ule with compulsory module components (MINF-M-120, MINF-M-120-KW, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120-MW)",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "1. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Programme Coordinator(INF-M-120)",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science",
+      "teaching_lang": "German",
+      "contents": "This is the first of two so-called \"abstract\" modules. In both with 6 ECTS credits rated modules, students can choose from a wide range of in-depth courses in Infomratics, Mediainformatics and Bioinformatics. The concrete contents of the courses can vary from semester to semester. They are usually inspired by the teaching staff's research and thus serve the principle of research orientation in teaching: By visiting in-depth modules, students will be introduced to current issues in research and gain insight into the development of the field.",
+      "qualification_aims": "By visiting special topics modules, students acquire the more abilities to understand university research: The introduction to current research projects of teachers, in particular, makes the students aware of how to deal with scientific issues and enables them for developing own ideas for advanced learning processes."
+    }
+  },
+  {
+    "section": "2.11",
+    "code": "WP 9",
+    "name": "Special Topics for Master II",
+    "inf_code": "INF-M-VT2",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Special Topics for Master II",
+          "rota": "WiSe, SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "45 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Special Topics for Master II",
+          "rota": "WiSe, SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components, compulsory mod- ule with compulsory module components (MINF-M-120, MINF-M-120-KW, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120-MW)",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "3. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Programme Coordinator(INF-M-120)",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science",
+      "teaching_lang": "German",
+      "contents": "This is the second of two so-called \"abstract\" modules in the master programme. In both with 6 ECTS credits rated modules, students can choose from a wide range of in-depth courses in Infomratics, Mediainformatics and Bioinformatics. The concrete contents of the courses can vary from semester to semester. They are usually inspired by the teaching staff's research and thus serve the principle of research orientation in teaching: By visiting in-depth modules, students will be introduced to current issues in research and gain insight into the development of the field.",
+      "qualification_aims": "By visiting special topics modules, students acquire more abilities to understand university research: The introduction to current research projects of teachers, in particular, makes the students aware of how to deal with scientific issues and enables them for developing own ideas for advanced learning processes."
+    }
+  },
+  {
+    "section": "2.12",
+    "code": "WP 10",
+    "name": "Algorithmics and Complexity",
+    "inf_code": "INF-AlK",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Algorithmic and Complexity",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Algorithmic and Complexity",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (INF-M-120), 3. Semester (INF-M-120)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. PhD Martin Hofmann",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Theoretical Computer Science Group",
+      "teaching_lang": "German",
+      "contents": "Algorithms play a pivotal role in the development of efficient programs and are among the central achievements of informatics. Complexity theory allows one to quantify the efficiency of algorithms and the inherent difficulty of computational problems. This module builds upon the Bachelor modules Algorithms and Data Structures and the complexity theory part of the module Formal Languages and Complexity . The module either covers advanced algorithms such as approximation methods, parallel algorithms, computational geometry, or else concentrates on design principles like randomisation, memoisation, nondeterminism, alternation, interaction, and the relationships between the complexity classes associated with those. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the tutorial class with concrete examples.",
+      "qualification_aims": "The students should be able to independently read and understand advanced textbooks and papers describing original research in the areas of algorithms and complexity. They should be able to apply fundamental methods and results of algorithmics and computational complexity theory in their own research.",
+      "part_of": "Masters Programme Computer Science (120 CP)"
+    }
+  },
+  {
+    "section": "2.13",
+    "code": "WP 11",
+    "name": "Compiler Technique and Type Systems",
+    "inf_code": "INF-CtTs",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Compiler Technique and Type Systems",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "45 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Compiler Technique and Type Systems",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120-KW, MINF-M-120, INF-M-120, MINF-M- 120-MCI, MINF-M-120-MG, MINF-M-120-MW), 3. Semester (MINF-M- 120-KW, MINF-M-120, INF-M-120, MINF-M-120-MCI, MINF-M-120-MG,",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. PhD Martin Hofmann",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Theoretical Computer Science Group",
+      "teaching_lang": "German",
+      "contents": "This module is concerned with the design and implementation of programming languages. This comprises the structure of a compiler, optimisation, and program analysis techniques such as type systems and abstract interpretation. It covers either the structure of a compiler: syntax analysis, intermediate code, optimisation, code generation, or the foundations of typing and program analysis: lambda calculus, polymorphism, subtyping, alias- and heap-analysis, abstract interpretation. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples. When the lectures focus on compiling techniques then a complete compiler is being developed and implemented in the exercises.",
+      "qualification_aims": "The students should be able to independently read and understand advanced textbooks and papers describing original research in the areas of compiling techniques and type systems. They should be able to apply fundamental methods and results as well as tools in those areas for their own research and software development."
+    }
+  },
+  {
+    "section": "2.14",
+    "code": "WP 12",
+    "name": "Knowledge Discovery in Databases II",
+    "inf_code": "INF-KDDII",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Knowledge Discovery in Datenbases II",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Knowledge Discovery in Datenbases II",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-B-150: Bachelor Programme in Computer Science with 30-CP Minor Subject - INF-B-180-CL: Bachelor Programme in Computer Science plus Computer Linguistics - INF-B-180-MA: Bachelor Programme in Computer Science plus Mathe- matics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (INF-M-120), 3. Semester (MINF-M-120, INF-M-120), 5. Semester (INF-B-180-STAT, INF-B-120, INF-B-180-MA, INF-B-150, INF- B-180-CL)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "responsible": "Dr. Matthias Schubert",
+      "contents": "The module contains advanced techniques providing solutions for the challanges of complex, large and volatile data collections. ## Big Data Analytics and Data Science - · Introduction to the topic and background - · Challenges ( volume, velocity, variety, veracity ) - · Relationship to other research areas. ## Data Mining in Large Data Repositories - · General approaches(sampling, micro-clustering, parallel computing) - · Sampling and micro-clustering techniques(z.B. cluster features, BIRCH, data bubbles) - · Parallel and distributed data mining (general principles, workflows, approaches to parallel knowledge discovery) - · Basic parallel and distributed data mining algorithms and their implementation - · Privacy Preserving Data Mining (risks, simple attacks, basic methods: data swapping, data perturbation, discretization). ## Optional Topics: - · Complexe attacks to privacy and counter measures - · Privacy preserving data mining algorithms. ## Data Mining on Volatile Data - · Stream data mining(basic problem setting, aging, concept drift, online and streams data mining) - · Algorithms for stream clustering - · Algorithms for stream classicition. ## Optional Topics: - · Advanced techniques for data aggregation in data streams - · Stream mining algorithms for further data mining tasks (e.g. frequent pattern mining in streams). ## High Dimensional Data - · Feature selection (redundance and relevance of features, search space, problem complexity) - · Feature and subspace evaluation(supervized and unsupervized criteria) - · Search algorithms for feature selection( forward selection, backward elimination, branch and bound) - · Feature reduction and metric learning( definitions and connection with related approaches) - · Linear feature reduction (principle component analysis, singular values decomposition) - · Clustering in high dimensional data spaces (top-down approach, buttom-up approach, locality assumption) - · Algorithms for clustering high-dimensional data (e.g. Clique, SubClu, 4C, Proclus, CASH, Co-Clustering). ## Optional Topics - · Advanced methods for supervized metric learning(e.g. Fisher faces, RCA, LMNN ) - · Manifold learning. ## Compound Data Objects - · Basic concepts of Ensemble learning (methods for generating diversity, combination functions) - · Ensemble techniques (e.g. Bagging, Boosting, ECOC) - · Multiview Data Mining (Composed feature spaces, Multiview distance measures, multiview algorithms, kernel combination) - · Multi-Instance Data Mining (Definition and connection to multiview data) - · Multi-Instance distnace measures(e.g. Hausdorff distance) - · Multi-Instance data mining algorithms (multi-instance learning, concept-based learning). ## Link Mining and Graph Mining - · Introduction to graph mining tasks (e.g. link prediction, dense subgraph discovery, centrality measures, subgraph mining) - · Distance measures between graphs (graph isomorphism, graph kernels, topological descriptors) - · Distance measures in graphs (e.g. random walk with repeat, shortest path) - · Centrality in networks(e.g. pagerank, Betweeness centrality) - · Link-Prediction (matrix factorization, classification) - · frequent subgraph mining (subgraph isomorphism, normal forms, algorithms e.g. GSPAN)",
+      "literature": "- · Han J., Kamber M., Pei J.Data Mining: ConceptsandTechniques3. Auflage, Morgan Kaufmann, 2011 - · Tan P.-N., Steinbach M., Kumar V. Introduction to Data MiningAddison-Wesley, 2006 - · Mitchell T. M. Machine Learning McGraw-Hill, 1997. The module consists of a lecture and an addition exercise class. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "With completing this modul the participants should be familiar with the following topics: - · problems and challenges of the analysis of real data repositories such as volume, velocity and complexity - · Approaches to handle high dimensional, complex structured adn linked data - · Approaches to handle volatile data - · Various setting and solution strategies in parallel and distributed Environments. The participants of the module should be able to: - · Develop and apply data mining algorithms for complex and linked data - · Implement parallel and distributed data mining algorithmes - · Develop and implement data mining algorithmens in volatile systems. Based on the learned knowledge and abilities the participants obtain the skill to: - · Design and develop knowledge discovery processes in large, volatile and/or complex data facilitating the establishd tools - · Evaluate the suitability of the introduced methods for given data sets and applictions and to select the well-suited methods.",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Database Systems Group",
+      "teaching_lang": "German, English"
+    }
+  },
+  {
+    "section": "2.15",
+    "code": "WP 13",
+    "name": "Knowledge Representation and Reasoning",
+    "inf_code": "INF-KRR",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Knowledge",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Representation and Reasoning Exercises: Knowledge Representation and Reasoning",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (INF-M-120), 3. Semester (MINF-M-120-KW, MINF-M-120, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120-MW)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Hans Jürgen Ohlbach",
+      "contents": "The representation of complex knowledge, and the reasoning from this is a central task of the modern industrial and knowledge-based society. Computer science plays a major role in this since it provides the mechanisms for the representation and processing of knowledge. This module addresses the foundation on knowledge representation and reasoning. ## The Topics Include - · Propositional Logic with set-semantics, - · The Description Logic ALC, - · Extensions of ALC, - · Tableau-based inference systems, soundness and completeness, - · OWL as standardisation of Description Logics, - · Protégé and OWL-APIs, - · rule systems (forward- and backward reasoning), - · Datalog, OPS5, Prolog, - · Semantic Web Rule Language (SWRL), - · uncertain reasonsing, in particular Fuzzy Logic.",
+      "literature": "- · Semantic Web: Grundlagen, Hitzler et al., Springer Verlag ISBN-13: 978-3540339939, - · The Description Logic Handbook, Baader et al, Cambridge University Press, ISBN-13: 978-0521781763, - · Description Logic Course of Enrico Franconi, http://www.inf.unibz.it/ franconi/dl/course/, - · Description Logics Courses and Tutorials, http://dl.kr.org/courses.html, - · Journal of Applied Ontologies, http://www.iospress.nl/journal/applied-ontology/. The module consists of a lecture and exercises. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "The students should be able to apply knowledge representation techniques, especially OWL, to practical problems. This means in particular that they understand the capabilities and limitations of the respective formalisms and can take them into consideration. In addition, they will learn the internal structures of the systems deep enough that they can also independently develop enhancements.",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Modelling Languages Group",
+      "teaching_lang": "German, English"
+    }
+  },
+  {
+    "section": "2.16",
+    "code": "WP 14",
+    "name": "Database Systems II",
+    "inf_code": "INF-DBSII",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Database Systems II",
+          "rota": "SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Database Systems II",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120-KW, MINF-M-120, MINF-M-120-MCI, MINF- M-120-MG, MINF-M-120-MW), 2. Semester (INF-M-120)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Christian Böhm",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Database Systems Group",
+      "contents": "This module addresses the fundamental techniques which are applied in the implementation of database systems such as transaction control, isolation of concurrent transactions, system recovery after failures, index structures and search methods as well as query processing and optimization. We discuss various algorithms and protocols for the synchronization of concurrent transactions and for the recovery after failures. Emphasis is also given to query processing and query optimization as well as index structures, particularly for relational, but also for nonrelational database systems, e.g. for content-based retrieval in multimedia databases. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "General understanding of basic methods for the implementation of database systems including transaction control, synchronisation of transactions, recovery techniques, as well as query processing and query optimization.",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "2.17",
+    "code": "WP 15",
+    "name": "Formal Techniques for Software Development",
+    "inf_code": "INF-FTS",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Formal Techniques for Software Development",
+          "rota": "SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "45 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Formal Techniques for Software Development",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120-KW, MINF-M-120, MINF-M-120-MCI, MINF- M-120-MG, MINF-M-120-MW), 2. Semester (INF-M-120)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Programme Coordinator(INF-M-120)",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science",
+      "teaching_lang": "German",
+      "contents": "Formal techniques for system development are based on mathematically founded specification techniques and procedures. The mathematical foundation allows it to precisely define static and dynamic properties of systems. This is the precondition for many validation, verification and refinement techniques. The module gives an introduction into one or more of the following formal methods for software development: formal object oriented software development, modelling and validation of parallel reactive systems and model checking, as well as analysis of non-functional properties like performance.. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "The students shall understand formal specification and verification techniques, they should be able to exploit their possibilities and apply them in concrete case studies."
+    }
+  },
+  {
+    "section": "2.18",
+    "code": "WP 16",
+    "name": "Mobile and Distributed Systems",
+    "inf_code": "INF-MVS",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Mobile and Distributed Systems",
+          "rota": "WiSe, SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        },
+        {
+          "teaching": "practical",
+          "component": "Practical Course on Mobile and Distributed Systems",
+          "rota": "WiSe, SoSe",
+          "attendance": "60 h (4 SWS)",
+          "selfstudy": "60 h",
+          "ects": "4 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-LGY: Teaching Gymnasium - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "2. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Claudia Linnhoff-Popien",
+      "contents": "This module provides an introduction to the relevant topics of distributed systems with a special emphasis on ubiquitous computing environments. In particular this module covers the following topics: - · Characterisation of mobile and distributed systems, - · Mobile devices and operating systems, - · Communication in distributed systems, - · Naming-, directory and location services, - · Services and service discovery, - · Context-aware services, - · Synchronization and election in distributed systems, - · Security in distributed systems, - · Scalability via replication, caching and distribution.",
+      "literature": "- · George Coulouris, Jean Dollimore, Tim Kindberg, Gordon Blair, Distributed Systems: Concepts and Design, Addison-Wesley, 5th Ed., 2011, ISBN-13 978-0132143011, - · Andrew S. Tanenbaum, Distributed Systems: Principles and Paradigms, Prentice Hall, 2nd rev. ed., 2006, ISBN-13: 978-0132392273, - · Alexander Schill, Thomas Springer, Verteilte Systeme: Grundlagen und Basistechnologien, Springer, 2nd. ed., 2012, ISBN-13: 978-3642257957. The module consists of a lecture and lecture hall exercises. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "prior_knowledge": "Prior knowledge of software development with Java are very helpful.",
+      "qualification_aims": "This module provides students with an comprehensive introduction to mobile and distributed systems. This is an important foundation for a purposive application and development of such systems. The necessary knowledge is provided to allow students to become acquainted with continuative concepts independently. Students learn to rapidly become acquainted with complex systems and interrelations.",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "2.19",
+    "code": "WP 17",
+    "name": "Knowledge Discovery in Databases I",
+    "inf_code": "INF-KDDI",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Knowledge Discovery in Databases I",
+          "rota": "SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Knowledge Discovery in Databases I",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-B-150: Bachelor Programme in Computer Science with 30-CP Minor Subject - INF-B-180-CL: Bachelor Programme in Computer Science plus Computer Linguistics - INF-B-180-MA: Bachelor Programme in Computer Science plus Mathe- matics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120), 2. Semester (INF-M-120), 4. Semester (INF- B-180-STAT, INF-B-120, INF-B-180-MA, INF-B-150, INF-B-180-CL)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Dr. Matthias Schubert",
+      "contents": "The module KDD I gives an introduction to the basics of automatic and semi automatic knowledge discovery from electronic data repositories. The module describes the general process as well as the major tasks and approaches. ## Knowledge Discovery and Data Mining - · Definition Knowledge Discovery and Data Mining - · KDD Process (different steps, iterative approach) - · Supervized and unsupervized learning - · Basic Data Mining tasks: Classification, Clustering, Outlier Detection, Regression, Frequent Pattern Mining. ## Feature Spaces - · Probability distributions (simple univariate and multivariate distributions, dependency of random variables) - · Distance and similariy measures (mathematical characteristics such as reflexifity, symmetry, transitivity) - · Examples for simple feature transformations (e.g. color histograms, bag of words). ## Optional Topics - · simple methods for feature selection (e.g. greedy forward selection) - · simple methods for feature reduction (e.g. PCA). ## Classification - · Classifier evaluation (testing schemes e.g. cross validation, bootstraping, leave-one-out, evaluation metrics) - · Formal aspects of learning (generalisation, overfitting) - · Decision trees - · Bayes classifier (naive Bayes, Baysian networks) - · instance based Classification. ## Optional Topics - · advanced classification methods (e.g. support vector machines, neuronal Networks, Gaussian classifiers, logistic regression) - · rule-based classifiers and inductive logical programming - · deep learning. ## Regression - · Problem definition (Evaluation of regression functions) - · Simple linear regression - · Basic methods for multivariate regression - · Advanced regression methods (e.g. kernel based regression, instance-based regression) ## Clustering - · Problem definition (aims, difference to classification) - · Partitioning clustering methods ( k-Means, expectation maximization, further methods e.g. PAM, CLARANCE, k-Modes) - · Density-based and hierarchical clustering (e.g. DBSCAN, OPTICS, Single Link). ## Optional Topics - · Self organizing maps - · Graph-based clustering and spectral clustering - · Evaluation of clusterings. ## Outlier Detection - · General setting (various outlier definitions, differences to clustering and classification) - · statistic outliers - · distance-based outliers - · local outlier (e.g. LOF). ## Optional Topics - · Advanced methods for outlier detection (e.g. ABOD) - · Evaluation of outlier detection methods. ## Frequent Itemset Mining and Association Rules - · Introduction to Pattern Mining (Frequency, Confidence, Monotony) - · Frequent Itemset Mining (Search space, apriori method) - · Assocition rules (computation, interestingness). ## Optional Topics - · Advanced algorithms for frequent itemset computation - · Data strutures to facilitate frequent itemset mining.",
+      "literature": "- · Han J., Kamber M., Pei J.Data Mining: ConceptsandTechniques3. Auflage, Morgan Kaufmann, 2011 - · Tan P.-N., Steinbach M., Kumar V. Introduction to Data MiningAddison-Wesley, 2006 - · Mitchell T. M. Machine Learning McGraw-Hill, 1997 - · Ester M., Sander J.: Knowledge Discovery in Databases: Techniken und Anwendungen Springer Verlag, September 2000 - · Witten I. H., Frank E., Hall M. A.Data Mining: Practical Machine Learning Tools and Techniques 3. Auflage, Morgan Kaufmann, 2011 The module consists of a lecture and an addition exercise class. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "After completing this modul the participants should be familiar with the following topics: - · the process of knowledge discovery in databases and the single steps involved in the process, - · basic tasks and approaches in data mining. The Participants of the module should be able to: - · analyze and formally describe feature spaces, similarity measures and distance metrics, - · employ and implement basic methods for the data mining tasks being introduced in the module, - · evaluate computed patterns and functions. Based on the learned knowledge and abilities the participants obtain the skill to: - · design and implement knowledge discovery processes for given problems, - · select the best suited among the introduced data mining methods for a given problem.",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Database Systems Group",
+      "teaching_lang": "English"
+    }
+  },
+  {
+    "section": "2.20",
+    "code": "WP 18",
+    "name": "IT-Management",
+    "inf_code": "INF-ITM",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: IT-Management",
+          "rota": "SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: IT-Management",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "2. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "contents": "This module addresses the challenges and solution approaches for managing complex systems and IT-infrastructures. The lecture addresses problems and solution approaches for running and managing heterogeneous distributed systems. The focus is on protocols, tools platforms and architectures for the management of complex networks and systems. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "The students shall develop a basic understanding of the techniques used for classical component oriented network and system management.",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "2.21",
+    "code": "WP 19",
+    "name": "Software Engineering for Special Application Areas",
+    "inf_code": "INF-SEspA",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Software Engineering for Special Application Areas",
+          "rota": "SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Software Engineering for Special Application Areas",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-B-150: Bachelor Programme in Computer Science with 30-CP Minor Subject - INF-B-180-CL: Bachelor Programme in Computer Science plus Computer Linguistics - INF-B-180-MA: Bachelor Programme in Computer Science plus Mathe- matics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics - INF-LGY: Teaching Gymnasium - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics",
+      "entry_req": "none",
+      "time_during_study": "2. Semester (MINF-M-120-KW, MINF-M-120, INF-M-120, MINF-M-120- MCI, MINF-M-120-MG, MINF-M-120-MW), 4. Semester (INF-B-180- STAT, INF-B-120, INF-B-180-MA, INF-B-150, INF-B-180-CL)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Rolf Hennicker",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Software Engineering Group",
+      "contents": "For different programming paradigms and different application areas it is necessary to have specifically tailored development techniques. This module gives an overview of software engineering methods for special application areas. These are, in particular, parallel and distributed systems, embedded systems, web applications, as well as systems relying on non-functional properties like performance and security. The module consists of a lecture and of additional exercises in groups. The concepts introduced in the lecture are practiced in the exercises by means of particular software development tasks.",
+      "qualification_aims": "The students should become familiar with systematic software development techniques for one of the above mentioned application areas and to apply them to concrete examples. They should get an overview about the basic software engineering methods for this application area and they should be able to propose and asses working solutions for practical problems in this area."
+    }
+  },
+  {
+    "section": "2.22",
+    "code": "WP 21",
+    "name": "Declarative Languages II",
+    "inf_code": "INF-DSII",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Declarative Languages II",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "90 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Declarative Languages",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "2. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. François Bry",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Modelling Languages Group",
+      "contents": "The module provides an introduction to the following: - · The paradigms of functional and logic programming: programming and semantics; - · Logic Programming: Prolog, logic-based knowledge representation, formal foundations; - · logical foundations of declarative Programming: type and model theories; - · side effects of declarative programming; - · Logic Programming of higher order, lazy streams, continuations, uniqueness types, monads; - · concurrent Logic Programming; - · Constraint Programming. The module consists of a lecture and / or seminar training (1 to 3 hours per week) and exercises (2 hours per week). The seminar provides an introduction to independent reading of scientific literature.",
+      "prior_knowledge": "The requirements include a thorough understanding of functional and logic programming.",
+      "qualification_aims": "The module focuses on teaching - · special programming approaches of functional and/or logic programming; - · recent research on the functional and/or logic programming.",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "2.23",
+    "code": "WP 22",
+    "name": "Spatial, Temporal and Multimedia Databases",
+    "inf_code": "INF-STMDB",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Spatial, Temporal and Multimedia Databases",
+          "rota": "SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "45 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Spatial, Temporal and Multimedia Databases",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components Usability This module is offered in the following programmes",
+      "entry_req": "none",
+      "time_during_study": "2. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Dr. Peer Kröger",
+      "contents": "This module deals with new techniques for similarity search, in particular the feature-based similarity search in databases with complex structured objects. These data include in particular: - · Multimedia objects and general multi-attribute objects; - · Objects with spatial extent (eg, CAD files, spatial objects, organic molecules, etc.); - · Time series and sequence data (eg, audio clips, video clips, etc.). The focus is on the efficiency and effectiveness of the presented techniques for similarity search and neighborhood quiries. In particular similarity search paradigms as the index-based search, multistage query processing and feature extraction methods for spatial and time-spatial data ar presented.",
+      "literature": "Hanan Samet: Foundations of Multidimensional and Metric Data Structures. Morgan Kaufmann, 2006. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise section with concrete examples.",
+      "qualification_aims": "The students will develop skills for efficient similarity search in databases with complex structured objects. ## 3 Special Topics The subsequent list of modules are a selection of modules which can be acknowledged as Special Topics modules. These modules are serve the broardening and deepening of the knowledge and abilities. Several of them are based on the current focus in the research of the teaching staff and thus serve the consequent implementation of the principle of research orientation in teaching. By visiting Special Topics modules students are already introduced to current issues in research early on and gain insight into the further development of the subject.",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Database Systems Group",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "3.1",
+    "code": "VT 1",
+    "name": "Mobile Communication",
+    "inf_code": "INF-MK",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Mobile Communication",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Mobile Communication",
+          "rota": "SoSe",
+          "attendance": "15 h (1 SWS)",
+          "selfstudy": "45 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes",
+      "time_during_study": "1. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Claudia Linnhoff-Popien",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Mobile and Distributed Systems Group",
+      "teaching_lang": "German",
+      "contents": "The rapid and global spread of 3G/4G mobile networks and the dissemination of wireless-enabled devices and routers for home use means that nowadays one can access the Internet almost everywhere wirelessly. According to the vision of ubiquitous computing, the mobile Internet has emerged as a natural technology. The lecture provides an overview of mobile communications, the technical principles and the practical implementation of wireless communication in modern scenarios. Besides the radio technology basics, also the organizational aspects of the larger mobile networks are considered. ## Topics of the course are among others: - · Mobility, - · Basics of Communication Systems (Shannon-Modell, Shannon-Theorem, Nyquist, . . . ), - · Antennas, RF propagation and radio transmission(Friis-Model, Motley-Keenan, Fading, Inverse Square Law, Gain, Aperture, . . . ), - · Modulation (AM, FM, PM, BFSK, DTMF, BPSK, Diff-BPSK, QPSK, OQPSK, QAM, MSK, GMSK, DSSS, OFDM), - · Multiplexing and Multiple Access (FDM, TDM, CDM, m-Sequences, Gold-Codes, OVSF, ODFMA), - · Cellular Networks (GSM, UMTS, LTE), - · Wireless Local Area Networks (Bluetooth, NFC, 802.11), - · Mobility Management (Channel Assignment Schemes, Mobile IP, . . . ), - · Planning of Cellular Networks, - · Location-based Services. ## Recommenden Literature: - · Stallings: Wireless Communications and Networks, ISBN: 978-8131709733 - · Schiller: Mobilkommunikation, ISBN: 978-3827370600 - · Küpper: Location-based Services, ISBN: 978-0470092316 The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "prior_knowledge": "Basic calculus (Analysis), Basics of computer networks",
+      "qualification_aims": "This module provides students with in-depth knowledge and understanding of mobile communication systems. This includes basics of wireless transmission, media access in wireless networks, multiple access, and more. Furthermore, historical and current wireless networking standards are discussed in detail. This background enables students to follow current developments in the area of mobile communication as well as to transform the knowledge to similar applications. This facilitated basics of wireless communication provides insights into physics and electrical engineering."
+    }
+  },
+  {
+    "section": "3.2",
+    "code": "VT 2",
+    "name": "Sensor Networks",
+    "inf_code": "INF-SN",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Sensor Networks",
+          "rota": "SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Sensor Networks",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes",
+      "time_during_study": "2. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Claudia Linnhoff-Popien",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Mobile and Distributed Systems Group",
+      "teaching_lang": "German",
+      "contents": "The module provides an overview of theory and applications in the field of sensor networks. Sensor networks are special computer networks in which a large set of nodes collect and process measured data in a cooperative way. A special role play the unmaintained wireless sensor networks. In these sensor networks the entire architecture has to be designed in such a way that the limited energy resources of the individual nodes can be used as efficiently as possible to meet the common measurement tasks. ## The topics include: - · architecture of sensor nodes and networks; - · special requirements for sensor networks; - · elements of the radio transmission; - · media access methods; - · error checking and correction; - · routing and addressing; - · topology detection and control; - · time synchronisation; - · localization in sensor networks; - · Examples.",
+      "literature": "- · Dargie, Poellabauer: Fundamentals of Wireless Sensor Networks: Theory and Practice, - · Akyildiz, Vuran: Wireless Sensor Networks. The module consists of a lecture and an addition exercise class. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "prior_knowledge": "Basic calculus (Analysis), Basics of computer networks",
+      "qualification_aims": "The module sensor networks provides the necessary knowledge and practical skills in the use of sensor networks which allows the students to independently develop, use, adapt and evaluate sensor networks and algorithms for them."
+    }
+  },
+  {
+    "section": "3.3",
+    "code": "VT 3",
+    "name": "Computer Architecture 2",
+    "inf_code": "INF-RA2",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Computer Architecture 2",
+          "rota": "SoSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Computer Architecture",
+          "rota": "SoSe",
+          "attendance": "15 h (1 SWS)",
+          "selfstudy": "45 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes",
+      "time_during_study": "2. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Dr. Gordon Cichon",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Mobile and Distributed Systems Group",
+      "teaching_lang": "German",
+      "contents": "The range of topics conveys a detailed understanding of important aspects of efficient modern computer systems like parallelity (Superscalar, SIMD, Multi- and Many-Core), memory hierarchy, concrete realization in different systems (Compute-Farm, GPU, Cell), their languages and APIs (MPI, CUDA, Map-Reduce). Applications from different areas are discussed and practiced, for example scientific computing (physical, electronical, mechanical or fluid mechanical simulations), multi media (graphics, 3d rendering, models), embedded systems (real time, mobile communications, GPS, control engineering, for example in cars), economy (analysis of financial products, high frequency trading), security (cryptography, image processing). ## The main topics of the course are as follows: - -Introduction, Motivation, History, - -Mathematical Foundations, - -Superscalar Pipelining, - -SIMD extensions (MMX, ISSE), - -Multi- and Many-Core Systems I (closely linked Clusters, GPU), - -Memory Hierarchy I (explicit: GPU, Cell), - -Memory Hierarchy II (implicit: Prediction and Prefetch), - -Multi- and Many-Core Systems II (loosly linked Clusters, Cloud Computing). Recommended Literature - · Randy Allen and Ken Kennedy, Optimizing Compilers for Modern Architectures: A Dependencebased Approach, Morgan Kaufmann, 2001, ISBN-13: 978-1558602861 - · David A. Patterson and John L. Hennessy, Computer Architecture - A Quantitative Approach, Morgan Kaufmann, 5th Edition, 2011, ISBN-13: 978-0123838728 - · Stoer, Bulirsch: Numerische Mathematik, Springer Berlin, 10th edition, 2007, ISBN-13: 978-3540453895 Basically the students work on their own, but they have the opportunity to join forces in small teams. After an introduction to each topic practical problems are solved independently.",
+      "prior_knowledge": "Knowledge from the Module 'Computer Architecture' (INF-RA)",
+      "qualification_aims": "The module provides in-depth understanding of complex and powerful modern computers, as they are now to be found in almost every computer, game console or smartphone. The students acquire the necessary knowledge to exploit the full potential of these complex architectures. The students gain insights to topics of electronical engineering and physics."
+    }
+  },
+  {
+    "section": "3.4",
+    "code": "VT 4",
+    "name": "Intellectual Property and Information Technology",
+    "inf_code": "INF-IPIT",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Intellectual Property and Information Technology",
+          "rota": "SoSe",
+          "attendance": "22.5 h (1.5 SWS)",
+          "selfstudy": "37.5 h",
+          "ects": "2 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Intellectual Property and Information Technology",
+          "rota": "SoSe",
+          "attendance": "7.5 h (0.5 SWS)",
+          "selfstudy": "22.5 h",
+          "ects": "1 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-B-150: Bachelor Programme in Computer Science with 30-CP Minor Subject - INF-B-180-CL: Bachelor Programme in Computer Science plus Computer Linguistics - INF-B-180-MA: Bachelor Programme in Computer Science plus Mathe- matics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis-",
+      "entry_req": "none",
+      "time_during_study": "2. Semester (MINF-M-120, INF-M-120), 4. Semester (INF-B-180-STAT, INF-B-120, INF-B-180-MA, INF-B-150, INF-B-180-CL)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "responsible": "Prof. Dr. Claudia Linnhoff-Popien",
+      "contents": "This module provides an overview of the possible intellectual property rights. It also serves to highlight specific courses of action for the protection of developments in the field of computer science. In addition to non-technical property rights, such as trademark, design rights and copyright, a special focus will be given to technical rights like patent rights and utility model rights. Besides the question 'How can I protect my development from imitation?' the module also addresses the problem to enforce acquired protection rights. ## The main topics include: - · Technical property rights (Patents, utility patents, property right strategies), - · Computer implemented inventions (Copyright protection, license agreements, patent protection for computer implemented inventions), - · Trademarks (trademark rights, trademarks, protection of trademarks, requirements for protection, infringement of trademarks), - · Design patents, employee invention law, - · Violation of intellectual property rights.",
+      "literature": "- · Andreas Heinemann, Patent- und Designrecht: PatR, 12. Auflage, ISBN-13: 978-3-40666154-9, - · Volker Ilzhöfer und Rainer Engels, Patent-, Marken- und Urheberrecht: Leitfaden für Ausbildung und Praxis, 8. Auflage, ISBN-13: 978-3800637270, - · Fachzeitschriften: \"Mitteilungen der deutschen Patentanwälte\", \"GRUR\", \"GRUR Int.\", \"Computer und Recht\". The module consists of a lecture and an additional exercise class. The concepts introduced in the lecture are deepened in the exercise part with practical cases. New content may be discussed or - depending on the number of participants - worked out in practical exercises.",
+      "qualification_aims": "The students gain an understanding of the basic principles and the possibilities in intellectual property laws. In particular, background knowledge about useful protection possibilities in computer science with respect to the exciting topic of software patents is put across. The student acquires the necessary skills to understand and assess these protection options in computer science.",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Mobile and Distributed Systems Group",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "3.5",
+    "code": "VT 5",
+    "name": "Multimedia Teaching and Learning Systems",
+    "inf_code": "MINF-MMLLS",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Multimedia Teaching and Learning Systems",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Multimedia Teaching and Learning Systems",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "2. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Heinrich Hußmann",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Media Informatics",
+      "contents": "The lecture discusses the use of multimedia technology for the improvement of learning processes. The great optimism which was prevalent in the 80s and 90s expecting revolutionary effects of multimedia technology on learning has in the meantime been replaced with more realistic insights. It is obvioud that progress in this area can only be achieved in small steps and that the whole area is still in a quite early stage of development. However, continuously refined technologies of e-learning finally have, after many setbacks, achieved a significant and growing level of application in practice. The lecture focuses on basic knowledge of long-term relevance, which will be important also in future developments. The contents of the lecture are oriented towards IT systems, but a large part of the material is taken from different disciplines, in particualr media psychology, educational psychology and media didactics. Technology issues are covered obly superficially. The lecture tries to comprehesively present scientifically founded guidelines for the optimal design of technical systems supporting teaching an learning. This knowledge can be transferred to a large extent also to the design of other multiemdia applications beyond learning and teaching. The main topics covered are: Physiological and psychological basic knowledge on human learning, theories of learning (behaviorism, cognitivism, constructivism, social learning), typology of systems supporting learning, theories of multimedia learning, development of learning applications, motivation theory, media didactics for multimedia content, cooperative learning. This is a classical classroom lecture, which is completely documented online as an audio/video recording. During the terms when the lecture is actually held, additional tutorials in small groups are offered. An additional online offer for self-study tutorials is under development.",
+      "qualification_aims": "The module shall - · provide an overview knowledge of current concepts and open problems in multimedia teaching and learning systems, as well as - · develop a basic understanding for the interdisciplinary aspects between computer science and pedagogical psychology.",
+      "teaching_lang": "German, English"
+    }
+  },
+  {
+    "section": "3.6",
+    "code": "VT 6",
+    "name": "Virtual Reality",
+    "inf_code": "INF-VR",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Virtual Reality",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exerises: Virtual Reality",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (INF-M-120), 2. Semester (MINF-M-120-KW, MINF-M-120- MCI, MINF-M-120-MG)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "teaching_lang": "German",
+      "contents": "The module consists of two components: the basics, diverse application areas, the functionality of input and output devices are taught in the theoretical part. Furthermore interaction and navigation techniques are described. Particular attention is paid to collaborative and networked virtual environments. Additionally practical part of the lecture introduces scene graph programming with OpenSG, working with VR hardware and software. The practical parts are important for the development of a final project, which is to be submitted at the end of the lecture.",
+      "qualification_aims": "- · Understanding of VR hardware and software in the context of the application areas; - · Knowledge about navigation and interaction techniques; - · Ability to create own VR applications."
+    }
+  },
+  {
+    "section": "3.7",
+    "code": "VT 7",
+    "name": "Virtualized Systems",
+    "inf_code": "INF-VS",
+    "fields": {
+      "components": [
+        {
+          "teaching": "practical",
+          "component": "Virtualized Systems",
+          "attendance": "90 h (6 SWS)",
+          "selfstudy": "0 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120-KW, MINF-M-120-MCI, MINF-M-120-MG), 2. Semester (INF-M-120)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "mündlich (15-30 Minute) oder Klausur (60-120 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "teaching_lang": "German",
+      "contents": "The following topics are addressed: - · Fundamentals of host virtualization, classic virtualization; selected virtualization techniques (binary translation, HW supported full virtualization) explained by means of specific instruction set and machine architectures. - · Virtualization in networks, including virtual components (switches, routers) and structures (VLAN, VPN) on the data link layer and the network layer. - · Virtual storage: block and file-system access protocols, logical storage elements; virtual I/O devices.",
+      "qualification_aims": "- · Understanding of the approaches to the virtualization of hosts, networks and storage; - · Knowledge of specific techniques in the three aforementioned domains of virtualization."
+    }
+  },
+  {
+    "section": "3.8",
+    "code": "VT 8",
+    "name": "Computational Geometry and Locational Reasoning",
+    "inf_code": "INF-CG",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Computational Geometry and Locational Reasoning",
+          "attendance": "45 h (3 SWS)",
+          "ects": "75 h",
+          "selfstudy": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Computational Geometry and Locational Reasoning",
+          "attendance": "30 h (2 SWS)",
+          "ects": "30 h",
+          "selfstudy": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "entry_req": "none",
+      "time_during_study": "1. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Hans Jürgen Ohlbach",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Modelling Languages Group",
+      "teaching_lang": "German",
+      "contents": "In the first part of the module, the classic themes of computational geometry are treated: Twodimensional polygons, three-dimensional polyeders, convex hull in 2D and 3D, intersection for sets of lines, polygon decomposition in 2D (triangulation, decomposition into monotone and convex polygons), Voronoi Diagrams, Delaughny Triangulation. In the second part simple 2D motion planning problems are introduced: point around obstacles, polygons around obstacles without rotation and with rotation, visibility graphs, Minkovski Sum. Finally, in the third part symbolic approaches are discussed that do not require concrete coordinates: Allen's interval calculus and the RCC8-calculus for point-based topologies.",
+      "literature": "- · Joseph O'Rouke, Computational Geometry, Cambridge University Press, ISBN 0521649765 - · M. deBerg et al, Computational Geometry: Algorithms and Applications, Springer Verlag, ISBN 3-540-65620-0 - · CGAL Computational Geometry Algorithms Library, https://www.cgal.org/ The module consists of a lecture and accompanying exercises. The concepts introduced in the lecture are practiced in the exercise class with concrete examples. The algorithms are programmed in C, as far as time allows. For many of the algorithms there are animations that illustrate the operation of the algorithms.",
+      "qualification_aims": "Students will get to know the data structures and algorithms, and to a certain extend implement them themselves. In addition, they encounter a number of well-known abstract algorithmic approaches in computer science and apply them to concrete nontrivial examples: iteration, recursion, divide and conquer (Quick Hull), approximation methods, sweep line, incremental procedures, potential field approaches, problem transformation, generalization (2D to 3D) deterministic search, nondeterministic search with constraint propagation and backtracking.",
+      "part_of": "Masters Programme Computer Science (120 CP)"
+    }
+  },
+  {
+    "section": "3.9",
+    "code": "VT 9",
+    "name": "Managing Massive Multiplayer Online Games",
+    "inf_code": "INF-MMOG",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Managing Massive Multiplayer Online Games",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Managing Massive Multiplayer Online Games",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "30 h",
+          "ects": "2 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120, INF-M-120), 3. Semester (MINF-M-120-KW, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120-MW)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Dr. Matthias Schubert",
+      "contents": "The modul contains basic concepts of the system architecture of a massive multiplayer online game(MMOG) server. Furthermore, the moduel introduces methods for monitoring the user behavior in MMOGs. ## Introduction to Massive Multiplaye Online Games - · Definition of computer games and classic game genres - · Business models in the area of computer games(boxed games, supscription, micro transactions) - · Abstract architecture of MMOGs. ## Core Functionalities in Computer Games - · Struture of a Game Core (Game State, Game Entity, Game Loop, action processing) - · Time models (draw based systemse,realtime processing, soft-realtime simulations) - · Spatial management tasks (hitbox, area of interest) - · Spatial queries in computer games (range queries, nearest neighbor queires, spatial joins) - · basic models for handling volatile spatial data(zoning, micro zoning, spatial subscribe, binary space partitioning tree). ## Optinal Topics - · advanced spatial index structures and their application to volatile data - · bulk loading and throw-away indexing. ## Distributed Games - · Architectur models for distributed Games (Client-Server, P2P Games) - · Distributed action processing (fat-client vs. thin-client, central and decentralized computation, local time stamps) - · Spatial movement and dead reckoning (update strategies, movement models, error correction) - · Network protocols and games (typical network traffic, suitablility of established protocols e.g. TCP, UDP ). ## Persistency in Online Games - · Tasks and Requirements to the persistency system im Games - · Documentation of match (state logs, action logs) - · Saving the current game states (Database transaktions, consistence and logging) - · Check-Point-Recovery methods for games (Naive Snapshot,Copy-on-update,Wait-free Zigzag,Waitfree PingPong). ## Artificial Intelligence in Games= Optinal Topics==== - · Routing in Games - · antagonistic search methods - · methods for discrete optimization to optimize computer entities - · swarm behavior. ## Game Analytics - · Definition and Game Analytics process - · Fraud Detection and categories of user misbehavior - · Cheat prevention and cheat detection - · Applications for analysing gaming strategies. ## Modelling Temporal Behavior - · Representing Behavior as action sequence - · Similarity measure for sequence data (e.g. Hamming distance, Levensthein distance) - · Fequent Subsequence Analysis (e.g. suffix trees) - · Statisticals models for sequence data and Markov-models - · Definition and Preprocessing for time series - · Similarity measures for time series (e.g. Dynamic Time Warping) - · Statistical models for continuous time. ## Modelling Spatial Behavior - · Overview of Spatial Data Mining in games (e.g. spatial prediciton, spatial outlier detection) - · Visualizing movement data (e.g. Heatmaps) - · Modelling movement with trajectories and methods for processing trajectories - · Similarity measures for trajectories (e.g. Longest Common Subsequenz) - · Trajectory patterns (e.g. meets, flocks). ## Optional Content - · Deriving trajectories from point data (Particle Filters, Kalman Filters). ## Modelling Player Relatopmns - · Match Making and Player Rankings (e.g. Elo, True Skill) - · Describing team perfoermance - · Models for player interaction and group formation.",
+      "literature": "- · M. Seif El-Nasr, A. Drachen, A. Canossa, Alessandro: Game Analytics- Maximizing the value of players, 1. Edition, Springer, 2013 - · J. Gregory: Game Engine Architecture, 2. Edition, Taylor and Francis Ltd, 2014 The module consists of a lecture and an addition exercise class. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "With completing this modul participants should be familiar with the following topics: - · Game genres, business models, architectures and system components of online games - · Techniques for temporal, spatial and interacting behavior analytics in games. Participants of the module should be able to: - · Apply and implement the introduced method for gaming server components - · Apply and implement methods for analysing player behavior as action sequences and spatiotemporal trajectories - · Apply the introduced ranking schemes for win-loss statistics. Based on the learned knowledge and abilities the participants obtain the skill to: - · Develop and implement online game servers - · Develop and implement Game Analytics solutions for detecting user misbehavior - · Develop Game Analytics methods for analysing strategies, player skill and gaming balance.",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Database Systems Group",
+      "teaching_lang": "German, English"
+    }
+  },
+  {
+    "section": "3.10",
+    "code": "VT 10",
+    "name": "Human Computation",
+    "inf_code": "INF-HC",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Human Computation",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Lab: Human Computation",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120, INF-M-120), 3. Semester (MINF-M-120-KW, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120-MW)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. François Bry",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science",
+      "contents": "Human Computation systems exploit the Internet and computers' ubiquity to combine human contributions and algorithms for solving problems that neither can solve alone. The lecture introduces first into the basic principles of Human Computation and into Human Computation systems. Then, it successively presents Human Computation systems called \"Games With A Purpose\", short \"GWAPs\", that exploit the ludic drive of humans and market-style Human Computation systems. Further, it discusses promises of Human Computation for markets. Finally, it briefly addresses how human inputs are aggregated into the information thought for, how to incite human contributors to participate in Human Computation, and ethical issues of Human Computation. The course consists of \"Reading Assignments,\" where advanced literature is read and discussed together. The exercises are designed as \"Labs\" in which new potential applications of the Human Computation will be conceptually designed together. The details of the literature and the individual \"Labs\" will be announced in the lecture and made available to the participants.",
+      "qualification_aims": "For problems which cannot be solved by computers alone, the students learn how human inputs are aggregated into the information thought for and how to incite human contributors to participate in Human Computation.",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "3.11",
+    "code": "VP 1",
+    "name": "Practical Course Advanced Computing",
+    "inf_code": "INF-PAC",
+    "fields": {
+      "components": [
+        {
+          "teaching": "practical",
+          "component": "Practical Course Advanced",
+          "rota": "SoSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "330 h",
+          "ects": "12"
+        },
+        {
+          "teaching": "training",
+          "component": "Computing",
+          "ects": "CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120: Masters Programme Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "2. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "contents": "Grid Computing and Parallel High Performance Computing (collectively referred to as Advanced Computing) allow for a solution of so called Grand Challenge Problems by utilizing coordinated resource sharing in virtual organizations. This topic will be explored in depth in this class by performing a series of practical exercises demonstrating various parallelization strategies and techniques. The parallel solutions will be implemented and tested on local clusters as well as on LRZ systems such as SuperMUC. To deploy the applications in the grid context, the grid middleware Globus Toolkit will be utilized.",
+      "qualification_aims": "The successful participant will learn about the usage of Grid and HPC resources in the context of scientific application development. The practical work will be accompanied by a series of lectures that lay the theoretical foundation for the student experiments.",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "3.12",
+    "code": "VP 2",
+    "name": "Parallel Computing: Foundations and Applications",
+    "inf_code": "INF-PCGA",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture: Parallel Computing: Foundations and Applications",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "45 h",
+          "ects": "3 CP"
+        },
+        {
+          "teaching": "exercise",
+          "component": "Exercises: Parallel Computing: Foundations and Applications",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-B-150: Bachelor Programme in Computer Science with 30-CP Minor Subject - INF-B-180-CL: Bachelor Programme in Computer Science plus Computer Linguistics - INF-B-180-MA: Bachelor Programme in Computer Science plus Mathe- matics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics - INF-M-120: Masters Programme Computer Science - MINF-B-180: Bachelor Programme in Media Informatics",
+      "entry_req": "none",
+      "time_during_study": "1. Semester (MINF-M-120-KW, MINF-M-120-MCI, MINF-M-120-MG), 3. Semester (INF-M-120), 5. Semester (INF-B-180-STAT, INF-B-120, INF-B- 180-MA, INF-B-150, INF-B-180-CL, MINF-B-180)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "contents": "Parallel computing encompasses the concurrent use of multiple cores to solve a given problem. Historically parallel computing has its roots in the area of scientific and high-performance computing (HPC), where today's Supercomputers are composed of a million computing cores and more. In recent years parallel computing has expanded its reach into almost all areas of the computing industry. Universally, servers, desktops, and notebooks are today equipped with multicore CPUs, a trend that is recently also expanding into the area of smartphones and tablets. In all cases the only way to make efficient use of the available hardware resources is the explicit parallel programming and parallel computing is thus increasingly becoming a \"must have skill\" for IT professionals. The module consists of a lecture and in addition exercises in small groups. The concepts introduced in the lecture are practiced in the exercise class with concrete examples.",
+      "qualification_aims": "The lecture is composed of three interwoven topical areas: parallel architectures, parallel algorithms and parallel programming. The successful participants will be able to identify independent parallel tasks in a variety of settings and create efficient realizations of algorithms on computing platforms that range from smartphones over accelerators to supercomputers such as SuperMUC at the Leibniz Supercomputing Centre."
+    }
+  },
+  {
+    "section": "3.13",
+    "code": "VP 3",
+    "name": "IT Operations Lab",
+    "inf_code": "INF-RBP",
+    "fields": {
+      "components": [
+        {
+          "teaching": "practical",
+          "component": "IT Operations Lab",
+          "rota": "WiSe",
+          "attendance": "90 h (6 SWS)",
+          "selfstudy": "270 h",
+          "ects": "12 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-B-180: Bachelor Programme in Media Informatics - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "3. Semester (MINF-M-120-KW, INF-M-120, MINF-M-120-MCI, MINF-M- 120-MG, MINF-M-120-MW), 5. Semester (MINF-B-180)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "mündlich (15-30 Minute) oder Klausur (60-120 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "contents": "IT system administration lab covers topics in administration of computer systems, infrastructures and operating systems. The main objective of the lab is to provide a comprehensive introduction to administration of IT systems by working with a Unix-like OS. In addition to explaining the essentials the lab presents best practices and recommendations in the area of information and communication technology. The lab is complemented by talks, presentations and guided tours that offer insight into operation of IT infrastructures and introduce daily activities and projects carried out at Leibniz Supercomputing Centre. Hands-on exercises designed for the Linux OS address the following topics: - · OS startup and shutdown, shell programming and cron job scheduler; - · User administration and access control; - · Lightweight Directory Access Protocol (LDAP); - · Pluggable Authentication Modules (PAM); - · Network File System (NFS), Automounter; - · Data backup and archiving; - · Installation of public domain software, such as network tools; - · Network debugging; - · Security; - · Internet. The students form teams consisting of two to four people. Members of each team work together to resolve exercises that introduce various services, e.g. LDAP or NFS, or topics, such as security. Exercises are provided to students on weekly basis. Each week one team is responsible for preparing a solution for the particular exercise and sharing it with other lab participants. In addition to the exercises students attend talks given by industry and academic experts on the overall topic 'Operation of medium- and large-scale IT infrastructures .",
+      "qualification_aims": "IT system administration lab conveys core knowledge and expertise required for administration of Unix or Linux systems. Moreover the lab motivates students to develop skills essential for successful operation of IT infrastructure: - · Definition of objectives and processes; - · Systematic problem analysis and resolution; - · Research skills; - · Efficient teamwork; - · Documentation of planned or performed activities.",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "3.14",
+    "code": "VP 4",
+    "name": "Practical Course Computer Networks",
+    "inf_code": "INF-PRN",
+    "fields": {
+      "components": [
+        {
+          "teaching": "practical",
+          "component": "Practical Course Computer",
+          "rota": "WiSe",
+          "attendance": "90 h (6 SWS)",
+          "selfstudy": "270 h",
+          "ects": "12"
+        },
+        {
+          "teaching": "training",
+          "component": "Networks",
+          "ects": "CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-B-150: Bachelor Programme in Computer Science with 30-CP Minor Subject - INF-B-180-CL: Bachelor Programme in Computer Science plus Computer Linguistics - INF-B-180-MA: Bachelor Programme in Computer Science plus Mathe- matics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics - INF-M-120: Masters Programme Computer Science",
+      "entry_req": "none",
+      "time_during_study": "2. Semester (MINF-M-120-KW, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120-MW), 3. Semester (INF-M-120), 5. Semester (INF-B-180- STAT, INF-B-120, INF-B-180-MA, INF-B-150, INF-B-180-CL, MINF-B- 180)",
+      "duration": "The module comprises 1 semester.",
+      "type_of_examination": "mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "contents": "The computer networks lab course provides insights around the technical details of computer networks and network management. The module course 'Computer networks and distributed systems' is the theoretical prerequisite for this lab course. The topics and exercises are organised in accordance with the ISO/OSI reference model and encompass: - · optical communication; - · virtual local area nets (VLANs); - · configuration of IPv4 and IPv6 networks; - · routing within and between autonomous systems; - · auxiliary and configuration protocols; - · application layer protocols; - · network management.",
+      "qualification_aims": "The students learn: - · administration of network components: switches, routers, wavelength division multiplexers, etc.; - · construction and configuration of networks and associations of networks; - · proficient use of tools for networks analysis and configuration; - · use of software packages for Internet services and network management.",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "3.15",
+    "code": "VP 5",
+    "name": "Practical Course IT-Security",
+    "inf_code": "INF-PITS",
+    "fields": {
+      "components": [
+        {
+          "teaching": "practical",
+          "component": "Practical Course IT-Security",
+          "rota": "WiSe",
+          "attendance": "90 h (6 SWS)",
+          "selfstudy": "270 h",
+          "ects": "12"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-M-120: Masters Programme Computer Science - MINF-M-120-KW: Masters Programme Media Informatics with Commu- nication Science - MINF-M-120-MCI: Masters Programme Human-Computer Interaction - MINF-M-120-MG: Masters Programme Media Informatics with Media Design - MINF-M-120-MW: Masters Programme Media Informatics with Media Economy",
+      "entry_req": "none",
+      "time_during_study": "2. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Dieter Kranzlmüller",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Communication Systems and System Programming Group",
+      "contents": "This practical course deals with and covers selected challenges in the area of TCP/IP-based communication systems. The topics of interest are especially concepts and basics of TCP/IP-based communication systems, hacking (i.e. portscans, spoofing, DoS, password cracking, rootkits), static und dynamic packet filtering, encryption, VPNs, checksums, digital signatures, certificates, network-based services as for example DNS, HTTP, SMTP and SSH, Application Level Gateways and Proxies, Firewall-architectures as well as Intrusion Detection Systems.",
+      "qualification_aims": "- · Understanding of the methods and techniques of IT-security, focusing on the security of communication systems; - · Application of tools in the area of IT-security.",
+      "teaching_lang": "German"
+    }
+  },
+  {
+    "section": "3.16",
+    "code": "VP 6",
+    "name": "Practical Course on Innovative Mobile Business Applications",
+    "inf_code": "INF-MBA",
+    "fields": {
+      "components": [
+        {
+          "teaching": "practical",
+          "component": "Practical Course on Mobile Business Applications",
+          "rota": "WiSe, SoSe",
+          "attendance": "90 h (6 SWS)",
+          "selfstudy": "90 h",
+          "ects": "6 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-B-150: Bachelor Programme in Computer Science with 30-CP Minor Subject - INF-B-180-CL: Bachelor Programme in Computer Science plus Computer Linguistics - INF-B-180-MA: Bachelor Programme in Computer Science plus Mathe- matics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics",
+      "entry_req": "none",
+      "time_during_study": "3. Semester (MINF-M-120, INF-M-120), 4. Semester (INF-B-180-STAT, INF-B-120, INF-B-180-MA, INF-B-150, INF-B-180-CL), 6. Semester (MINF-B-180)",
+      "duration": "The module comprises 1 semester. Praxisleistung () und mündlich (15-30 Minute)",
+      "type_of_examination": "Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Claudia Linnhoff-Popien",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Mobile and Distributed Systems Group",
+      "teaching_lang": "German",
+      "contents": "The course takes places in cooperation with an industry partner and consists of two stages. The first stage is made up of three theoretical sessions during lecture period, which are used for presenting the ongoing topics to the students and for the formation of working groups. The participants then have the possibility to discuss the topics as well as to introduce their own ideas and proposals. Eventually, tasks will be assigned to the working groups in order to create conceptual designs for each topic. In the second stage the participants will practically implement the developed concepts. Over the time of two weeks the students will work in groups on the system's implementation (if possible at the industry partner's site). The practical course concludes with a presentation of the results on behalf of the participants. Typically, this course involves the following aspects: - · mobile application development (e.g., for iOS or Android), - · delevopment of corresponding databases and backend systems (usually Java-based), - · realization of hardware-based functionalities using specialized platforms, such as RaspberryPi or Arduino boards. Participants are working autonomously in teams of usually about four to six persons, while intensively being supported by staff from the Lehrstuhl and the industry partner.",
+      "prior_knowledge": "Profound knowledge of object-oriented software development and distributed systems",
+      "qualification_aims": "The practical course offers its participants the possibility to design and implement innovative solutions for current topics in cooperation with a partner from industry. Participants will gain practical experience concerning the realization of innovative IT projects. This provides challenges for the students on different levels: (unforeseeable) technical difficulties have to be overcome, working groups must organize themselves and act as a team even under pressure. Participants will learn to put their existing knowledge to good use as well as to quickly and autonomously acquire new knowledge. Apart from challenges such as solving unknown problems and understanding new technologies, non-technical tasks such as project management, communication with real customers and presentation of results have to be accomplished."
+    }
+  },
+  {
+    "section": "3.17",
+    "code": "VP 7",
+    "name": "Practical Course on iOS Development",
+    "inf_code": "INF-IOS",
+    "fields": {
+      "components": [
+        {
+          "teaching": "lecture",
+          "component": "Lecture about iOS Development",
+          "rota": "WiSe",
+          "attendance": "15 h (1 SWS)",
+          "selfstudy": "45 h",
+          "ects": "2 CP"
+        },
+        {
+          "teaching": "practical",
+          "component": "Practical Course for iOS",
+          "rota": "WiSe",
+          "attendance": "45 h (3 SWS)",
+          "selfstudy": "75 h",
+          "ects": "4 CP"
+        },
+        {
+          "teaching": "training",
+          "component": "Developments",
+          "rota": "SoSe"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes - INF-B-120: Bachelor Programme in Computer Science with 60-CP Minor Subject - INF-B-150: Bachelor Programme in Computer Science with 30-CP Minor Subject - INF-B-180-CL: Bachelor Programme in Computer Science plus Computer Linguistics - INF-B-180-MA: Bachelor Programme in Computer Science plus Mathe- matics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics - INF-B-180-STAT: Bachelor Programme in Computer Science plus Statis- tics",
+      "entry_req": "none",
+      "time_during_study": "3. Semester (MINF-M-120-KW, MINF-M-120, INF-M-120), 5. Semester (INF-B-180-STAT, INF-B-120, INF-B-180-MA, INF-B-150, INF-B-180-CL)",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Praxisleistung () Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Prof. Dr. Claudia Linnhoff-Popien",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science",
+      "contents": "The module consists of a theory and a programming phase. Starting with the theory phase the basics for the program development for the iOS operating system will be taught. It consists of an introduction to the programming language Objective-C, object-oriented programming with message passing, as well as an overview of the architecture of the operating system. Important aspects of the Foundation Framework and some selected core frameworks are presented. The theory classes provide the central ideas and concepts to facilitate a deeper understanding of the relevant themes. In the practical classes, independent iOS applications are designed and developed in teams of 3 to 6 participants. Here, the participants should be able to build on the theoretical foundations. The theory part of the course consists of an interactive lecture. In the practice phase, participants then work independently in small teams. ## The Topics Include: - · Introduction to Objective-C, - · Modell-View-Controller Concept, - · User Interface Components, - · User Interface Navigation, - · Storyboards, - · Notifications, - · iOS State Model, - · Storing State / Data, - · Event Handling (Touches and Gestures), - · Utilizing Sensors, - · Utilizing Built-In Databases, - · Utilizing Communication Interfaces and Libraries, - · Threading and Dispatch-Queues.",
+      "literature": "- · iOS Programming - The Big Nerd Ranch Guide (4th Edition) (Big Nerd Ranch Guides) The theory part of the course consists of an interactive lecture. In the practice phase, participants then work independently in small teams. German",
+      "prior_knowledge": "Profound knowledge of object-oriented software development.",
+      "qualification_aims": "The module provides an introduction to the iOS development using Objective-C. The participants will develop the ability to quickly become familiar with a largely unknown programming language and operating system such that they can implement their ideas. Previous knowledge of the (object-oriented) software development is certainly helpful."
+    }
+  },
+  {
+    "section": "3.18",
+    "code": "VP 8",
+    "name": "Practical Course on Automotive Technologies",
+    "inf_code": "INF-AP",
+    "fields": {
+      "components": [
+        {
+          "teaching": "practical training",
+          "component": "Practical Course on Automotive Technologies",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
+      "type": "elective module with compulsory module components",
+      "usability": "This module is offered in the following programmes",
+      "time_during_study": "3. Semester",
+      "duration": "The module comprises 1 semester.",
+      "grading": "marked",
+      "type_of_examination": "Hausarbeit () und Praxisleistung () Repeatability: arbitrary, Admission Requirements: none",
+      "responsible": "Dr. Gordon Cichon",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Mobile and Distributed Systems Group",
+      "teaching_lang": "German",
+      "contents": "The Automotive Technologies module provides a practical introduction to the use of embedded microprocessor systems in the automotive sector, in particular in the areas of powertrain and safety. In particular the requirements in real-time and the constraints of power consumption and memory are addressed. The students will have the opportunity to work with real microprocessors from the automotive environment. After they are put into operation, it is shown how they can be used for digital and analog conversion and the input and output of data. A first system consisting of sensors and actuators is set up by the students. Finally it is practically taught how a cross-device communication using the CAN-bus can be realized. ## The main topics of the course are: - · Introduction and setup of a real system, - · Microarchitecture of real time systems and specific optimizations for embedded applications, - · Periphery: I/O, digital/analog conversion, - · Sensors, actors, - · Communication with the CAN bus. Students work independently and have the opportunity to form small teams. After an introduction to the specific topic area practical problems are solved independently.",
+      "prior_knowledge": "Basic knowledge in C programming; Lecture: Computer Architecture",
+      "qualification_aims": "The Automotive Technologies module provides the knowledge about embedded microcontroller systems in the automotive sector. The participants acquire the skills to deal with the specific needs of real-time operation and the limitations in power and memory consumption. The event promotes the interpersonal skills to contribute to software development projects in the automotive industry. In addition the students gain insights to topics of electronical engineering and physics. ## 4 Curricula The course can be started in the winter semester and in the summer semester. For both start semesters curricula are proposed. The plans are only suggestions. Every student is free to follow another curriculum which is compatible with the examination regulations. ## 1. Semester (WiSe) Shortname Component CP ------------------------------------------------------ ------------------------------------------------------ ------------------------------------------------------ You can choose fünf modules from the following list: You can choose fünf modules from the following list: You can choose fünf modules from the following list: INF-WAL Scientific Working and Teaching 6 INF-LoSp Logic and Specification 6 INF-MSE Methods of Software Engineering 6 INF-DSI Declarative Languages I 6 INF-AlK Algorithmics and Complexity 6 1 advanced module 6 ## 2. Semester (SoSe) Shortname Component CP ------------------------------------------------------ --------------------------------------------------------- ------ INF-PfTI Practical Course in Advanced Topics in Computer Science 6 You can choose vier modules from the following list: You can choose vier modules from the following list: INF-DBSII Database Systems II 6 INF-FTS Formal Techniques for Software Development 6 INF-MVS Mobile and Distributed Systems 6 INF-KDDI Knowledge Discovery in Databases I 6 INF-ITM IT-Management 6 INF-SEspA Software Engineering for Special Application Areas 6 INF-DSII Declarative Languages II 6 INF-STMDB Spatial, Temporal and Multimedia Databases 6 1 advanced module 6 ## 3. Semester (WiSe) Shortname Component CP ------------------------------------------------------ ---------------------------------------------------------- ------ INF-PfTI Practical Course in Advanced Topics in Computer Science 6 INF-Ma-Sem Seminar on Special Topics in Computer Science for Master 6 You can choose drei modules from the following list: You can choose drei modules from the following list: INF-ITS IT-Security 6 INF-CtTs Compiler Technique and Type Systems 6 INF-KDDII Knowledge Discovery in Databases II 6 INF-KRR Knowledge Representation and Reasoning 6 1 advanced module 6 ## 4. Semester (SoSe) Shortname Component CP ------------- ------------------------------- ------ INF-MA Master Thesis and Examination 30 ## 1. Semester (SoSe) Shortname Component CP ------------------------------------------------------ ------------------------------------------------------ ------ You can choose fünf modules from the following list: You can choose fünf modules from the following list: INF-WAL Scientific Working and Teaching 6 INF-DBSII Database Systems II 6 INF-FTS Formal Techniques for Software Development 6 INF-MVS Mobile and Distributed Systems 6 INF-KDDI Knowledge Discovery in Databases I 6 INF-ITM IT-Management 6 INF-SEspA Software Engineering for Special Application Areas 6 INF-STMDB Spatial, Temporal and Multimedia Databases 6 1 advanced module 6 ## 2. Semester (WiSe) Shortname Component CP ------------------------------------------------------ --------------------------------------------------------- ------ INF-PfTI Practical Course in Advanced Topics in Computer Science 6 You can choose vier modules from the following list: You can choose vier modules from the following list: INF-LoSp Logic and Specification 6 INF-MSE Methods of Software Engineering 6 INF-DSI Declarative Languages I 6 INF-ITS IT-Security 6 INF-AlK Algorithmics and Complexity 6 INF-CtTs Compiler Technique and Type Systems 6 INF-KDDII Knowledge Discovery in Databases II 6 INF-KRR Knowledge Representation and Reasoning 6 ## 3. Semester (SoSe) Shortname Component CP ------------------------------------------------------ ---------------------------------------------------------- ------ INF-PfTI Practical Course in Advanced Topics in Computer Science 6 INF-Ma-Sem Seminar on Special Topics in Computer Science for Master 6 You can choose drei modules from the following list: You can choose drei modules from the following list: INF-DBSII Database Systems II 6 INF-FTS Formal Techniques for Software Development 6 INF-MVS Mobile and Distributed Systems 6 INF-DSII Declarative Languages II 6 1 advanced module 6 ## 4. Semester (WiSe) Shortname Component CP ------------- ------------------------------- ------ INF-MA Master Thesis and Examination"
+    }
+  }
+]
