@@ -1,0 +1,9 @@
+﻿id,user_utterance,expected_route,expected_program,notes
+EX1,What does the module Statistical Modelling cover?,QA,stat,EXAMPLE. route = QA / plan / what-if / clarify
+EX2,"I want to specialise in causal inference, plan my master",plan,stat,EXAMPLE
+EX3,Can I swap WP 8 for WP 5 in my plan?,what-if,stat,EXAMPLE
+EX4,"I'm not sure what to study, what are my options?",clarify,stat,"EXAMPLE - too vague, agent should ask back"
+EX5,"I study Economics, build me a plan",plan,eco,EXAMPLE
+,,,,
+,,,,
+,,,,

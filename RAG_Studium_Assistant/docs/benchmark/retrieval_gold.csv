@@ -1,0 +1,7 @@
+﻿id,program,query,relevant_module_codes,notes
+EX1,stat,I want to focus on machine learning and causal inference,"WP 5, WP 8, WP 9, WP 52","EXAMPLE - relevant electives, comma-separated. Look codes up in reference_modules.csv"
+EX2,stat,survival analysis and clinical trials,"WP 6, WP 2, WP 10",EXAMPLE
+EX3,eco,empirical / applied econometrics,"WP 2, WP 4, WP 10",EXAMPLE
+,,,,
+,,,,
+,,,,

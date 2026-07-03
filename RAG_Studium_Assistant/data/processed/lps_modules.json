@@ -1,0 +1,709 @@
+[
+  {
+    "code": "P 1",
+    "name": "Master Forum I",
+    "kind": "mandatory",
+    "ects": 6,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 1,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 6 ECTS credits have to be acquired.",
+      "workload_hours": 180,
+      "component_ects": [
+        6
+      ]
+    },
+    "page_start": 4,
+    "page_end": 5
+  },
+  {
+    "code": "P 2",
+    "name": "Formal Methods I",
+    "kind": "mandatory",
+    "ects": 6,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 1,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 6 ECTS credits have to be acquired.",
+      "workload_hours": 180,
+      "component_ects": [
+        4,
+        2
+      ]
+    },
+    "page_start": 6,
+    "page_end": 7
+  },
+  {
+    "code": "WP 1",
+    "name": "Logic I",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 1,
+    "duration_semesters": 1,
+    "scheduling_notes": "With regard to the compulsory elective modules WP 1 – WP 24, six compulsory elective modules must be taken. In doing so, two of them should be taken in the 1st, two of them should be taken in the 2nd and two of them should be taken in the 3rd semester.",
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 8,
+    "page_end": 9
+  },
+  {
+    "code": "WP 2",
+    "name": "Logic II",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 1,
+    "duration_semesters": 1,
+    "scheduling_notes": "With regard to the compulsory elective modules WP 1 – WP 24, six compulsory elective modules must be taken. In doing so, two of them should be taken in the 1st, two of them should be taken in the 2nd and two of them should be taken in the 3rd semester.",
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 10,
+    "page_end": 11
+  },
+  {
+    "code": "WP 3",
+    "name": "General Philosophy of Science I",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 1,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 12,
+    "page_end": 13
+  },
+  {
+    "code": "WP 4",
+    "name": "General Philosophy of Science II",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 1,
+    "duration_semesters": 1,
+    "scheduling_notes": "With regard to the compulsory elective modules WP 1 – WP 24, six compulsory elective modules must be taken. In doing so, two of them should be taken in the 1st, two of them should be taken in the 2nd and two of them should be taken in the 3rd semester.",
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 14,
+    "page_end": 15
+  },
+  {
+    "code": "WP 5",
+    "name": "Philosophy of the Special Sciences I",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 1,
+    "duration_semesters": 1,
+    "scheduling_notes": "With regard to the compulsory elective modules WP 1 – WP 24, six compulsory elective modules must be taken. In doing so, two of them should be taken in the 1st, two of them should be taken in the 2nd and two of them should be taken in the 3rd semester.",
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 16,
+    "page_end": 17
+  },
+  {
+    "code": "WP 6",
+    "name": "Philosophy of the Special Sciences II",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 1,
+    "duration_semesters": 1,
+    "scheduling_notes": "With regard to the compulsory elective modules WP 1 – WP 24, six compulsory elective modules must be taken. In doing so, two of them should be taken in the 1st, two of them should be taken in the 2nd and two of them should be taken in the 3rd semester.",
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 18,
+    "page_end": 19
+  },
+  {
+    "code": "P 3",
+    "name": "Master Forum II",
+    "kind": "mandatory",
+    "ects": 6,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 6 ECTS credits have to be acquired.",
+      "workload_hours": 180,
+      "component_ects": [
+        6
+      ]
+    },
+    "page_start": 20,
+    "page_end": 21
+  },
+  {
+    "code": "P 4",
+    "name": "Formal Methods II",
+    "kind": "mandatory",
+    "ects": 6,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 6 ECTS credits have to be acquired.",
+      "workload_hours": 180,
+      "component_ects": [
+        4,
+        2
+      ]
+    },
+    "page_start": 22,
+    "page_end": 23
+  },
+  {
+    "code": "WP 7",
+    "name": "Philosophy of Logic and Mathematics I",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 24,
+    "page_end": 25
+  },
+  {
+    "code": "WP 8",
+    "name": "Philosophy of Logic and Mathematics II",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 26,
+    "page_end": 27
+  },
+  {
+    "code": "WP 9",
+    "name": "Philosophy of Logic and Mathematics III",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 28,
+    "page_end": 29
+  },
+  {
+    "code": "WP 10",
+    "name": "Philosophy of Logic and Mathematics IV",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 30,
+    "page_end": 31
+  },
+  {
+    "code": "WP 11",
+    "name": "Rational Choice and Formal Epistemology I",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 32,
+    "page_end": 33
+  },
+  {
+    "code": "WP 12",
+    "name": "Rational Choice and Formal Epistemology II",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 34,
+    "page_end": 35
+  },
+  {
+    "code": "WP 13",
+    "name": "Rational Choice and Formal Epistemology III",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 36,
+    "page_end": 37
+  },
+  {
+    "code": "WP 14",
+    "name": "Rational Choice and Formal Epistemology IV",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 38,
+    "page_end": 39
+  },
+  {
+    "code": "WP 15",
+    "name": "Themes in Analytic Philosophy I",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": "With regard to the compulsory elective modules WP 1 – WP 24, six compulsory elective modules must be taken. In doing so, two of them should be taken in the 1st, two of them should be taken in the 2nd and two of them should be taken in the 3rd semester.",
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 40,
+    "page_end": 41
+  },
+  {
+    "code": "WP 16",
+    "name": "Themes in Analytic Philosophy II",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 42,
+    "page_end": 43
+  },
+  {
+    "code": "WP 17",
+    "name": "Themes in Analytic Philosophy III",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": "With regard to the compulsory elective modules WP 1 – WP 24, six compulsory elective modules must be taken. In doing so, two of them should be taken in the 1st, two of them should be taken in the 2nd and two of them should be taken in the 3rd semester.",
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 44,
+    "page_end": 45
+  },
+  {
+    "code": "WP 18",
+    "name": "Themes in Analytic Philosophy IV",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 2,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 46,
+    "page_end": 47
+  },
+  {
+    "code": "P 5",
+    "name": "Master Forum III",
+    "kind": "mandatory",
+    "ects": 6,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 3,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 6 ECTS credits have to be acquired.",
+      "workload_hours": 180,
+      "component_ects": [
+        6
+      ]
+    },
+    "page_start": 48,
+    "page_end": 49
+  },
+  {
+    "code": "P 6",
+    "name": "Preparation of the Master Thesis",
+    "kind": "mandatory",
+    "ects": 6,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 3,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 6 ECTS credits have to be acquired.",
+      "workload_hours": 180,
+      "component_ects": [
+        6
+      ]
+    },
+    "page_start": 50,
+    "page_end": 51
+  },
+  {
+    "code": "WP 19",
+    "name": "Logic III",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 3,
+    "duration_semesters": 1,
+    "scheduling_notes": "With regard to the compulsory elective modules WP 1 – WP 24, six compulsory elective modules must be taken. In doing so, two of them should be taken in the 1st, two of them should be taken in the 2nd and two of them should be taken in the 3rd semester.",
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 52,
+    "page_end": 53
+  },
+  {
+    "code": "WP 20",
+    "name": "Logic IV",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 3,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 54,
+    "page_end": 55
+  },
+  {
+    "code": "WP 21",
+    "name": "General Philosophy of Science III",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 3,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 56,
+    "page_end": 57
+  },
+  {
+    "code": "WP 22",
+    "name": "General Philosophy of Science IV",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 3,
+    "duration_semesters": 1,
+    "scheduling_notes": "With regard to the compulsory elective modules WP 1 – WP 24, six compulsory elective modules must be taken. In doing so, two of them should be taken in the 1st, two of them should be taken in the 2nd and two of them should be taken in the 3rd semester.",
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 58,
+    "page_end": 59
+  },
+  {
+    "code": "WP 23",
+    "name": "Philosophy of the Special Sciences III",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 3,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 60,
+    "page_end": 61
+  },
+  {
+    "code": "WP 24",
+    "name": "Philosophy of the Special Sciences IV",
+    "kind": "elective",
+    "ects": 9,
+    "rota": [
+      "WiSe"
+    ],
+    "recommended_semester": 3,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 9 ECTS credits have to be acquired.",
+      "workload_hours": 270,
+      "component_ects": [
+        9
+      ]
+    },
+    "page_start": 62,
+    "page_end": 63
+  },
+  {
+    "code": "P 7",
+    "name": "Master Forum IV",
+    "kind": "mandatory",
+    "ects": 6,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 4,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 6 ECTS credits have to be acquired.",
+      "workload_hours": 180,
+      "component_ects": [
+        6
+      ]
+    },
+    "page_start": 64,
+    "page_end": 65
+  },
+  {
+    "code": "P 8",
+    "name": "Final Module",
+    "kind": "mandatory",
+    "ects": 24,
+    "rota": [
+      "SoSe"
+    ],
+    "recommended_semester": 4,
+    "duration_semesters": 1,
+    "scheduling_notes": null,
+    "language": "English",
+    "evidence": {
+      "ects_prose": "For successful completion of the module, 24 ECTS credits have to be acquired.",
+      "workload_hours": 720,
+      "component_ects": [
+        20,
+        4
+      ]
+    },
+    "page_start": 66,
+    "page_end": 67
+  }
+]

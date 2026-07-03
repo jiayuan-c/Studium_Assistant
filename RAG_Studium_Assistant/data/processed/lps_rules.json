@@ -1,0 +1,17 @@
+{
+  "program": "M.A. Logic and Philosophy of Science (PStO 2021)",
+  "total_ects": 120,
+  "mandatory": ["P 1", "P 2", "P 3", "P 4", "P 5", "P 6", "P 7", "P 8"],
+  "scheduling_recommendation": {
+    "binding": false,
+    "note": "Six compulsory elective modules (WP 1-24, 9 ECTS each): two in semester 1, two in semester 2, two in semester 3. Final Module (P 8, thesis) in semester 4."
+  },
+  "tracks": {
+    "Logic and Philosophy of Science": {
+      "total_ects": 54,
+      "clauses": [
+        {"type": "free_choice", "from": ["WP 1..WP 24"]}
+      ]
+    }
+  }
+}
