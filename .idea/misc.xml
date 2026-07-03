@@ -3,5 +3,8 @@
   <component name="Black">
     <option name="sdkName" value="CLAprojects_interpreter" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="CLAprojects_interpreter" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="rag_env" project-jdk-type="Python SDK" />
+  <component name="PyPackaging">
+    <option name="earlyReleasesAsUpgrades" value="true" />
+  </component>
 </project>
