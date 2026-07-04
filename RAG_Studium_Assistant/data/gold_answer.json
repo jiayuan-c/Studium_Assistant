@@ -1,0 +1,182 @@
+[
+  {
+    "query_id": "q0001",
+    "question": "How many credits does Economic Research have?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["WP 6", "WP 8", "WP 12"],
+    "gold_answer": "It depends on which specific economic research course you're going to take. Advanced Economic Research Methods has 6 ECTS, Studies in Economic Research has 12 ECTS, and Advanced Economic Research Applications has 6 ECTS.",
+    "type": "ambiguous",
+    "answerable": true
+  },
+  {
+    "query_id": "q0002",
+    "question": "Do I need to take an exam in oder to pass all compulsory modules?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["P 1", "P 2", "P 3", "P 4", "P 5", "P 6"],
+    "gold_answer": "No, for P1, P2, P3, P4 and P5 you need to pass a written exam, but for P6 Final Module you need to write your Master's Thesis and attend a colloquium.",
+    "type": "ambiguous",
+    "answerable": true
+  },
+  {
+    "query_id": "q0003",
+    "question": "I want to learn something about Economic policy, which courses do you recommend and in which semester?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["WP 5", "WP 7", "WP 11"],
+    "gold_answer": "Courses related to Economic policy are Topics in Economic Policy Methods in 2. semester, Studies in Economic Policy and Topics in Economic Policy Applications, both in 3. semester.",
+    "type": "ambiguous",
+    "answerable": true
+  },
+  {
+    "query_id": "q0004",
+    "question": "When should I take empirical Economics course?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["WP 2", "WP 4", "WP 5", "WP 10"],
+    "gold_answer": "There are four courses related to empirical Economics, you should take WP2, WP4 and WP5 in 2. semester, and take WP10 in 3. semester.",
+    "type": "ambiguous",
+    "answerable": true
+  },
+  {
+    "query_id": "q0005",
+    "question": "How many ECTS does Microeconomics for Master's Students provide?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["P 1"],
+    "gold_answer": "6 ECTS",
+    "type": "lookup",
+    "answerable": true
+  },
+  {
+    "query_id": "q0006",
+    "question": "Which semester is Public Economics scheduled in?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["P 5"],
+    "gold_answer": "Semester 1",
+    "type": "lookup",
+    "answerable": true
+  },
+  {
+    "query_id": "q0007",
+    "question": "What is the teaching language for Studies in Economic Policy?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["WP 7"],
+    "gold_answer": "Dean of Studies",
+    "type": "lookup",
+    "answerable": true
+  },
+  {
+    "query_id": "q0008",
+    "question": "How many hours should I spend for Topics in Economic Theory Applications?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["WP 9"],
+    "gold_answer": "180 hours are recommended.",
+    "type": "lookup",
+    "answerable": true
+  },
+  {
+    "query_id": "q0009",
+    "question": "Compare the credit points and recommended semester of all compulsory modules except the Final Module.",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["P 1", "P 2", "P 3", "P 4", "P 5"],
+    "gold_answer": "Each of these compulsory modules provides 6 ECTS and is recommended to be taken in the 1. semester.",
+    "type": "multi-modules",
+    "answerable": true
+  },
+  {
+    "query_id": "q0010",
+    "question": "How many modules allow an oral exam as one of the possible forms of final assessment?.",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["WP 3", "WP 4", "WP 5", "WP 6", "WP 9", "WP 10", "WP 11", "WP 12"],
+    "gold_answer": "8.",
+    "type": "multi-modules",
+    "answerable": true
+  },
+  {
+    "query_id": "q0011",
+    "question": "Can I only take WP3, WP4, WP5 and WP6 for my 2. semester study?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["WP 3", "WP 4", "WP 5", "WP 6"],
+    "gold_answer": "No. These four modules add up to only 24 ECTs, but you must choose 30 ECTs in the 2. semester and one of these elective compulsory modules must be chosen from WP1 or WP2.",
+    "type": "multi-modules",
+    "answerable": true
+  },
+  {
+    "query_id": "q0012",
+    "question": "I am interested in Economic Research, make a plan for my 3. semester study.",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["WP 8", "WP 9", "WP 10", "WP 12"],
+    "gold_answer": "You can choose Studies in Economic Research with 12 ECTs, Topics in Economic Theory Applications, Topics in Empirical Economics Applications and Advanced Economic Research Applications with each 6 ECTs. With total 30 ECTs, this plan suits your interest and the rules for elective compulsory modules perfectly.",
+    "type": "multi-modules",
+    "answerable": true
+  },
+  {
+    "query_id": "q0013",
+    "question": "How many SWS does Macroeconomics for Master's Students require and how many hours does that mean?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["P 2"],
+    "gold_answer": "4 SWS, is equal to 60 hours.",
+    "type": "phrase/acronym",
+    "answerable": true
+  },
+  {
+    "query_id": "q0014",
+    "question": "In Which language is PE taught?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["P 5"],
+    "gold_answer": "Public Economic is taught in English.",
+    "type": "phrase/acronym",
+    "answerable": true
+  },
+  {
+    "query_id": "q0015",
+    "question": "Is SET graded?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["WP 1"],
+    "gold_answer": "Yes, Studies in Economic Theory is graded.",
+    "type": "phrase/acronym",
+    "answerable": true
+  },
+  {
+    "query_id": "q0016",
+    "question": "How many ECTs are required for the module that includes the graduation thesis discussion session?",
+    "gold_handbook": "eco_modules",
+    "gold_module": ["P 6"],
+    "gold_answer": " 30 ECTs.",
+    "type": "phrase/acronym",
+    "answerable": true
+  },
+  {
+    "query_id": "q0017",
+    "question": "What is the email address of the Dean of Studies responsible for the elective modules?",
+    "gold_handbook": "",
+    "gold_module": "",
+    "gold_answer": "Answer not possible.",
+    "type": "unanswerable",
+    "answerable": false
+  },
+  {
+    "query_id": "q0018",
+    "question": "In which room does the Econometrics for Master's Students lecture take place?",
+    "gold_handbook": "",
+    "gold_module": "",
+    "gold_answer": "Answer not possible.",
+    "type": "unanswerable",
+    "answerable": false
+  },
+  {
+    "query_id": "q0019",
+    "question": "What is the maximum number of students admitted to Topics in Empirical Economics?",
+    "gold_handbook": "",
+    "gold_module": "",
+    "gold_answer": "Answer not possible.",
+    "type": "unanswerable",
+    "answerable": false
+  },
+  {
+    "query_id": "q0020",
+    "question": "Who is the current president of America?",
+    "gold_handbook": "",
+    "gold_module": "",
+    "gold_answer": "Answer not possible.",
+    "type": "unanswerable",
+    "answerable": false
+  }
+]
