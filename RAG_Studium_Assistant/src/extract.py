@@ -6,9 +6,10 @@ load_dotenv()
 client = OpenAI(api_key=os.getenv("DEEPSEEK_API_KEY"), base_url="https://api.deepseek.com")
 
 # Convention: data/chunks/{program}_chunks.json -> data/processed/{program}_modules.json
+# run file by 'python src/extract.py program'
 program = sys.argv[1] if len(sys.argv) > 1 else "stat"
-chunks = json.loads(pathlib.Path(f"data/chunks/{program}_chunks.json").read_text())
-OUT_PATH = f"data/processed/{program}_modules.json"
+chunks = json.loads(pathlib.Path(f"data/chunks/{program}_chunks.json").read_text(encoding='utf-8'))
+OUT_PATH = f"data/processed/{program}_0_modules.json"
 print(f"Program: {program} | {len(chunks)} chunks")
 
 SCHEMA_PROMPT = """
@@ -40,7 +41,7 @@ def extract(chunk):
             {"role": "user", "content": chunk["raw_text"]},
         ],
     )
-    return json.loads(resp.choices[0].message.content)
+    return json.loads(resp.choices[0].message.content) # convert json to python dict
 
 def kind_of(code):
     return "elective" if code.strip().upper().startswith("WP") else "mandatory"
@@ -82,7 +83,7 @@ for m in modules:
     if not isinstance(ects, int) or ects <= 0:
         failures.append(f"{t}: bad/missing ects ({ects})"); continue
     
-    # hard: etc must be in the original propose
+    # hard: ects must be in the original prose
     if str(ects) not in (ev.get("ects_prose") or ""):         
         failures.append(f"{t}: ects {ects} not in ects_prose")
 
@@ -109,5 +110,5 @@ if failures:
     for f in failures: print("   -", f)
 else:
     pathlib.Path(OUT_PATH).write_text(
-        json.dumps(modules, ensure_ascii=False, indent=2))
+        json.dumps(modules, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✅ all hard checks passed → wrote {OUT_PATH}")

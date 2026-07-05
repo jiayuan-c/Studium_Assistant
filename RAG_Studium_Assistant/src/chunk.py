@@ -10,10 +10,10 @@ load_dotenv()
 client = OpenAI(api_key=os.getenv("DEEPSEEK_API_KEY"), base_url="https://api.deepseek.com")
 
 # Convention: data/raw_pdfs/{program}.pdf -> data/chunks/{program}_chunks.json
-# Add a handbook: drop {program}.pdf into data/raw_pdfs/ and run `python -m src.chunk {program}`
+# Add a handbook: drop {program}.pdf into data/raw_pdfs/ and run `python -m src.chunk program`
 program = sys.argv[1] if len(sys.argv) > 1 else "stat"
 PDF = f"data/raw_pdfs/{program}.pdf"
-OUT_PATH = f"data/chunks/{program}_chunks.json"
+OUT_PATH = f"data/chunks/{program}_1_chunks.json"
 doc = fitz.open(PDF)
 print(f"Program: {program} | pages: {doc.page_count}")
 
@@ -43,6 +43,7 @@ resp = client.chat.completions.create(
     response_format={"type": "json_object"},   # return a JSON object, not a string
 )
 
+# check the number of extracted modules and print some of them
 # manifest is the list of modules extracted by the LLM, with code and title for each module.
 manifest = json.loads(resp.choices[0].message.content)["modules"]
 print("modules:", len(manifest))
@@ -53,18 +54,18 @@ for m in manifest[:3] + manifest[-3:]:
 # =============================================================================
 # PART 2 — Locate each module's start page in the PDF
 # =============================================================================
-# use code and title from manifest to locate the starting page of each module in the PDF, so that we can chunk each module seperately.
+# use code and title from manifest to locate the starting page of each module in the PDF, so that we can chunk each module separately.
 def norm(s):
     return re.sub(r"\s+", " ", s).strip().lower()   # normalize whitespace and case for easier matching
 
-TOC_LINE = re.compile(r"\.{2,}\s*\d+\s*$") # catolog page: point + page number
+TOC_LINE = re.compile(r"\.{2,}\s*\d+\s*$") # catalogue page: point + page number
 
-starts = []          # page_index of the start of each module
+starts = []          # save page_index of the start of each module
 mi = 0               # manifest index 
 for page_index in range(doc.page_count):
     if mi >= len(manifest):
         break
-    lines = [l for l in doc[page_index].get_text().splitlines() if l.strip()]
+    lines = [l for l in doc[page_index].get_text().splitlines() if l.strip()] # remove blank lines
     lines = [l for l in lines if not TOC_LINE.search(l)]   # remove catalog page lines, which can interfere with matching
 
     top = norm(" ".join(lines[:6]))          # the top 6 lines of the page, normalized for matching
@@ -83,7 +84,7 @@ for j in (0, 1, 2, len(starts) - 1):
 # =============================================================================
 # the module page numbers should be reasonable, so we can use the gaps between located start pages to estimate the typical module length in pages, and chunk each module's text accordingly.
 gaps = [starts[i+1] - starts[i] for i in range(len(starts)-1)]
-typical = int(statistics.median(gaps))
+typical = int(statistics.median(gaps)) # 中位数 # for predicting the pages of the last module
 
 chunks = []
 for j, page in enumerate(starts):
@@ -138,5 +139,5 @@ else:
 # PART 5 - Output
 # =============================================================================
 out = pathlib.Path(OUT_PATH)
-out.write_text(json.dumps(chunks, ensure_ascii=False, indent=2))
+out.write_text(json.dumps(chunks, ensure_ascii=False, indent=2), encoding="utf-8")
 print("wrote", out, "—", len(chunks), "chunks")
